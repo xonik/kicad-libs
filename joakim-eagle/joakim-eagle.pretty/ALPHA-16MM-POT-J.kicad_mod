@@ -1,0 +1,228 @@
+(footprint "ALPHA-16MM-POT-J"
+	(version 20241229)
+	(generator "pcbnew")
+	(generator_version "9.0")
+	(layer "F.Cu")
+	(descr "POTENTIOMETER\n\nsingle carbon potentiometer, 16 mm")
+	(property "Reference" "REF**"
+		(at -6.985 -12.7 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "fffea5a4-cd6e-4e2c-bfa1-99a17cb6c2fe")
+		(effects
+			(font
+				(size 1.1684 1.1684)
+				(thickness 0.1016)
+			)
+			(justify left bottom)
+		)
+	)
+	(property "Value" "ALPHA-16MM-POT-J"
+		(at -6.985 -14.605 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "866fb273-58c7-46ff-9940-cb162365b6bc")
+		(effects
+			(font
+				(size 1.1684 1.1684)
+				(thickness 0.1016)
+			)
+			(justify left bottom)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "039f100f-0a75-4183-bd80-fb767592490c")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "a83378ac-4b13-4d53-a21c-ad14dee93967")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(fp_line
+		(start -8.5 -9.1)
+		(end -8.5 0)
+		(stroke
+			(width 0.2032)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "c9483e0d-34d6-44ad-83d5-0fe0b3fb9ec6")
+	)
+	(fp_line
+		(start -8.5 -9.1)
+		(end 8.5 -9.1)
+		(stroke
+			(width 0.2032)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "27ae2ee5-1ed8-4797-bac6-4b0efa221d8a")
+	)
+	(fp_line
+		(start -8.5 0)
+		(end 8.5 0)
+		(stroke
+			(width 0.2032)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "7ce3953e-ad2a-4520-b4c7-a1dbc3ed7ce7")
+	)
+	(fp_line
+		(start 8.5 0)
+		(end 8.5 -9.1)
+		(stroke
+			(width 0.2032)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "0e0f1c64-a4df-47ea-a189-fe45f34dc904")
+	)
+	(fp_line
+		(start -3.5 0)
+		(end -3.5 6)
+		(stroke
+			(width 0.2032)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "e2b816a1-7c67-47f1-9d47-950476285f69")
+	)
+	(fp_line
+		(start -3.5 6)
+		(end -3 6.5)
+		(stroke
+			(width 0.2032)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "bda22b9a-f50b-43d0-a1ce-5339255fd432")
+	)
+	(fp_line
+		(start -3 6.5)
+		(end -2.9 6.5)
+		(stroke
+			(width 0.2032)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "d1ba81fa-b065-45da-9c8f-526b0e601974")
+	)
+	(fp_line
+		(start -2.9 6.5)
+		(end -2.9 15)
+		(stroke
+			(width 0.2032)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "0b8e5011-86bf-4869-b63f-c4620efc2e61")
+	)
+	(fp_line
+		(start -2.9 6.5)
+		(end 2.9 6.5)
+		(stroke
+			(width 0.2032)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "298957ed-2d2f-4367-9582-a37ac0aed297")
+	)
+	(fp_line
+		(start -2.9 15)
+		(end 2.9 15)
+		(stroke
+			(width 0.2032)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "5b70745c-7cb6-49d8-8bf8-27f284e54617")
+	)
+	(fp_line
+		(start 2.9 6.5)
+		(end 2.9 15)
+		(stroke
+			(width 0.2032)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "4cd10f2e-502e-4d02-8064-53a1ec4e4ee9")
+	)
+	(fp_line
+		(start 2.9 6.5)
+		(end 3 6.5)
+		(stroke
+			(width 0.2032)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "baebfcd1-223f-4082-8503-cdfe9f721621")
+	)
+	(fp_line
+		(start 3 6.5)
+		(end 3.5 6)
+		(stroke
+			(width 0.2032)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "f25da0ff-3e9f-44be-944b-1f1f1fde1a64")
+	)
+	(fp_line
+		(start 3.5 0)
+		(end 3.5 6)
+		(stroke
+			(width 0.2032)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "e7ac175a-734a-410f-afca-15a2eece5441")
+	)
+	(pad "C" thru_hole oval
+		(at 0 -3.8 90)
+		(size 3.6 1.8)
+		(drill 1.2)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(solder_mask_margin 0.1016)
+		(thermal_bridge_angle 0)
+		(uuid "7bc87cd3-f104-47d7-b5fa-a1fad75a0d28")
+	)
+	(pad "L" thru_hole oval
+		(at -5 -3.8 90)
+		(size 3.6 1.8)
+		(drill 1.2)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(solder_mask_margin 0.1016)
+		(thermal_bridge_angle 0)
+		(uuid "ed663819-54d4-48e2-ad48-8f181208cc9a")
+	)
+	(pad "R" thru_hole oval
+		(at 5 -3.8 90)
+		(size 3.6 1.8)
+		(drill 1.2)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(solder_mask_margin 0.1016)
+		(thermal_bridge_angle 0)
+		(uuid "0b0a7b93-0490-45a1-93f2-9d5c0c346cee")
+	)
+	(embedded_fonts no)
+)

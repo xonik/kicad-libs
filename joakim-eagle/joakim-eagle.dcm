@@ -1,0 +1,1247 @@
+EESchema-DOCLIB  Version 2.0
+#
+$CMP LED_J_2X4
+D <b>LED</b><p> <u>Everlight</u>:<br> rectangular 2 x 4 mm, 594
+$ENDCMP
+#
+$CMP LED_J_3MM-LEFT
+D <b>LED</b><p> <u>Everlight</u>:<br> rectangular 2 x 4 mm, 594
+$ENDCMP
+#
+$CMP LED_J_3MM-RIGHT
+D <b>LED</b><p> <u>Everlight</u>:<br> rectangular 2 x 4 mm, 594
+$ENDCMP
+#
+$CMP LED_J_3MM
+D <b>LED</b><p> <u>Everlight</u>:<br> rectangular 2 x 4 mm, 594
+$ENDCMP
+#
+$CMP EC12E
+D ALPS rotary Encoder EC12E series
+$ENDCMP
+#
+$CMP PIC18F2_313_DIP
+D <b>Flash Microcontroller with nanoWatt Technology</b><br> High-Performance PWM and A/D, 28-Pin <p> Source: http://ww1.microchip.com/downloads/en/DeviceDoc/39616C.pdf
+$ENDCMP
+#
+$CMP PIC18F2_314_DIP
+D <b>Flash Microcontroller with nanoWatt Technology</b><br> High-Performance PWM and A/D, 28-Pin <p> Source: http://ww1.microchip.com/downloads/en/DeviceDoc/39616C.pdf
+$ENDCMP
+#
+$CMP PIC18F2_313_W
+D <b>Flash Microcontroller with nanoWatt Technology</b><br> High-Performance PWM and A/D, 28-Pin <p> Source: http://ww1.microchip.com/downloads/en/DeviceDoc/39616C.pdf
+$ENDCMP
+#
+$CMP PIC18F2_314_W
+D <b>Flash Microcontroller with nanoWatt Technology</b><br> High-Performance PWM and A/D, 28-Pin <p> Source: http://ww1.microchip.com/downloads/en/DeviceDoc/39616C.pdf
+$ENDCMP
+#
+$CMP AD633_N
+D AD633 Multiplier (X*Y)/(10*Z)
+$ENDCMP
+#
+$CMP AD633
+D AD633 Multiplier (X*Y)/(10*Z)
+$ENDCMP
+#
+$CMP AD5547
+D <b>Dual-Current Output, Parallel Input 16 bit Multiplying DAC</b><p> Source: http://www.analog.com/media/en/technical-documentation/data-sheets/AD5547_5557.pdf
+$ENDCMP
+#
+$CMP TL072J_P
+D <b>OP AMP</b>
+$ENDCMP
+#
+$CMP TL072J_D
+D <b>OP AMP</b>
+$ENDCMP
+#
+$CMP TL072J_T
+D <b>OP AMP</b>
+$ENDCMP
+#
+$CMP ADR02
+D <b>Ultracompact Precision 5.0V Voltage Reference</b><p> Analog Devices<p> http://docs-europe.electrocomponents.com/webdocs/10ad/0900766b810adbed.pdf
+$ENDCMP
+#
+$CMP MA03-1J_C
+D <b>PIN HEADER</b>
+$ENDCMP
+#
+$CMP MA03-1J_P
+D <b>PIN HEADER</b>
+$ENDCMP
+#
+$CMP MA03-1J_N
+D <b>PIN HEADER</b>
+$ENDCMP
+#
+$CMP MA04-1J_C
+D <b>PIN HEADER</b>
+$ENDCMP
+#
+$CMP MA04-1J_P
+D <b>PIN HEADER</b>
+$ENDCMP
+#
+$CMP MA04-1J_N
+D <b>PIN HEADER</b>
+$ENDCMP
+#
+$CMP MA08-1J_C
+D <b>PIN HEADER</b>
+$ENDCMP
+#
+$CMP MA08-1J_P
+D <b>PIN HEADER</b>
+$ENDCMP
+#
+$CMP MA08-1J_N
+D <b>PIN HEADER</b>
+$ENDCMP
+#
+$CMP MA09-1J_C
+D <b>PIN HEADER</b>
+$ENDCMP
+#
+$CMP MA09-1J_P
+D <b>PIN HEADER</b>
+$ENDCMP
+#
+$CMP MA09-1J_N
+D <b>PIN HEADER</b>
+$ENDCMP
+#
+$CMP MA01-1J_C
+D <b>PIN HEADER</b>
+$ENDCMP
+#
+$CMP MA01-1J_P
+D <b>PIN HEADER</b>
+$ENDCMP
+#
+$CMP MA01-1J_N
+D <b>PIN HEADER</b>
+$ENDCMP
+#
+$CMP MA01-1J_N8MM
+D <b>PIN HEADER</b>
+$ENDCMP
+#
+$CMP MA05-1J_C
+D <b>PIN HEADER</b>
+$ENDCMP
+#
+$CMP MA05-1J_P
+D <b>PIN HEADER</b>
+$ENDCMP
+#
+$CMP MA15-1J_C
+D <b>PIN HEADER</b>
+$ENDCMP
+#
+$CMP MA15-1J_P
+D <b>PIN HEADER</b>
+$ENDCMP
+#
+$CMP MA20-1J_C
+D <b>PIN HEADER</b>
+$ENDCMP
+#
+$CMP MA20-1J_P
+D <b>PIN HEADER</b>
+$ENDCMP
+#
+$CMP LM13700_N
+D National Dual OTA with buffers.
+$ENDCMP
+#
+$CMP LM13700_M
+D National Dual OTA with buffers.
+$ENDCMP
+#
+$CMP LM13700_SL
+D National Dual OTA with buffers.
+$ENDCMP
+#
+$CMP ICP
+D PIC In circuit programmer port
+$ENDCMP
+#
+$CMP MA04-2J
+D <b>PIN HEADER</b>
+$ENDCMP
+#
+$CMP MA05-2J
+D <b>PIN HEADER</b>
+$ENDCMP
+#
+$CMP MA08-2J
+D <b>PIN HEADER</b>
+$ENDCMP
+#
+$CMP MA08-2J_SMD
+D <b>PIN HEADER</b>
+$ENDCMP
+#
+$CMP MA03-2J
+D <b>PIN HEADER</b>
+$ENDCMP
+#
+$CMP MA03-2J_MINI
+D <b>PIN HEADER</b>
+$ENDCMP
+#
+$CMP MA06-2J
+D <b>PIN HEADER</b>
+$ENDCMP
+#
+$CMP MA07-2J
+D <b>PIN HEADER</b>
+$ENDCMP
+#
+$CMP MA09-2J
+D <b>PIN HEADER</b>
+$ENDCMP
+#
+$CMP MA10-2J
+D <b>PIN HEADER</b>
+$ENDCMP
+#
+$CMP MA17-2J
+D <b>PIN HEADER</b>
+$ENDCMP
+#
+$CMP MA20-2J
+D <b>PIN HEADER</b>
+$ENDCMP
+#
+$CMP XTAL-J
+D <B>CRYSTAL</B>
+$ENDCMP
+#
+$CMP POT16_W_BRACKET____
+D <b>POTENTIOMETER</b><p> potentiometer, 16 mm w 5mm pitch and OMEG bracket, 17,8 x 7,5 mm
+$ENDCMP
+#
+$CMP 1N4148_DO35-10
+D <B>DIODE</B><p> high speed (Philips)
+$ENDCMP
+#
+$CMP 1N4148_DO35-5
+D <B>DIODE</B><p> high speed (Philips)
+$ENDCMP
+#
+$CMP 1N4148_DO35-7
+D <B>DIODE</B><p> high speed (Philips)
+$ENDCMP
+#
+$CMP 1N4148_0603
+D <B>DIODE</B><p> high speed (Philips)
+$ENDCMP
+#
+$CMP 1N4148_0805
+D <B>DIODE</B><p> high speed (Philips)
+$ENDCMP
+#
+$CMP 1N4148_SOD323
+D <B>DIODE</B><p> high speed (Philips)
+$ENDCMP
+#
+$CMP 1N4148_SOT23
+D <B>DIODE</B><p> high speed (Philips)
+$ENDCMP
+#
+$CMP C-OR-R_050_075-025X100
+D Combined part for resistors and capacitors
+$ENDCMP
+#
+$CMP C-OR-R_050_075-030X100
+D Combined part for resistors and capacitors
+$ENDCMP
+#
+$CMP TRIM_EU-
+D <b>POTENTIOMETER</b>
+$ENDCMP
+#
+$CMP TRIM_EU-_PT10-R065
+D <b>POTENTIOMETER</b>
+$ENDCMP
+#
+$CMP TRIM_EU-_RM065
+D <b>POTENTIOMETER</b>
+$ENDCMP
+#
+$CMP TRIM_EU-_3296X
+D <b>POTENTIOMETER</b>
+$ENDCMP
+#
+$CMP TRIM_EU-_S64W
+D <b>POTENTIOMETER</b>
+$ENDCMP
+#
+$CMP C-EU-J_50_75-25X100
+D <B>CAPACITOR</B>, European symbol
+$ENDCMP
+#
+$CMP C-EU-J_0402
+D <B>CAPACITOR</B>, European symbol
+$ENDCMP
+#
+$CMP C-EU-J_0603
+D <B>CAPACITOR</B>, European symbol
+$ENDCMP
+#
+$CMP J112
+D N-channel Field Effect-TRANSISTOR
+$ENDCMP
+#
+$CMP J112_SOT
+D N-channel Field Effect-TRANSISTOR
+$ENDCMP
+#
+$CMP PIC16F18325_P
+D <b>14-Pin, Flash-Based 8-Bit</b> CMOS Microcontroller<p>
+$ENDCMP
+#
+$CMP PIC16F18325_SL
+D <b>14-Pin, Flash-Based 8-Bit</b> CMOS Microcontroller<p>
+$ENDCMP
+#
+$CMP PIC16F18325_ST
+D <b>14-Pin, Flash-Based 8-Bit</b> CMOS Microcontroller<p>
+$ENDCMP
+#
+$CMP MAX5216
+D <b>DIGITAL/ANALOG CONVERTER</b> Covers MAX5214 (14 bit), MAX5216 (16 bit)
+$ENDCMP
+#
+$CMP MA02-1J_C
+D 
+$ENDCMP
+#
+$CMP MA02-1J_P
+D 
+$ENDCMP
+#
+$CMP MA02-1J_N
+D 
+$ENDCMP
+#
+$CMP 4013_N
+D Dual D <b>FLIP FLOP</b>, set/reset
+$ENDCMP
+#
+$CMP 4013_D
+D Dual D <b>FLIP FLOP</b>, set/reset
+$ENDCMP
+#
+$CMP 4013_T
+D Dual D <b>FLIP FLOP</b>, set/reset
+$ENDCMP
+#
+$CMP IR3109
+D Roland IR3109 Filter chip.  The IR3109 contains four transconductance amplifiers designed for VCF applications in electronic musical instruments.
+$ENDCMP
+#
+$CMP BA662-J
+D 
+$ENDCMP
+#
+$CMP 2SA1015
+D 
+$ENDCMP
+#
+$CMP IR3109-OTA
+D 
+$ENDCMP
+#
+$CMP M5218J_AFP
+D <b>DUAL LOW-NOISE OPERATIONAL AMPLIFIER</b> (DUAL POWER SUPPLY TYPE)<p> Source: Mitsubishi M5218AL/P/FP
+$ENDCMP
+#
+$CMP M5218J_L
+D <b>DUAL LOW-NOISE OPERATIONAL AMPLIFIER</b> (DUAL POWER SUPPLY TYPE)<p> Source: Mitsubishi M5218AL/P/FP
+$ENDCMP
+#
+$CMP MC14551J_N
+D Quad 2-channel analog <b>MULTIPLEXER/DEMULTIPLEXER</b>
+$ENDCMP
+#
+$CMP MC14551J_D
+D Quad 2-channel analog <b>MULTIPLEXER/DEMULTIPLEXER</b>
+$ENDCMP
+#
+$CMP 1S2473_5
+D 
+$ENDCMP
+#
+$CMP 1S2473_7
+D 
+$ENDCMP
+#
+$CMP 1S2473_10
+D 
+$ENDCMP
+#
+$CMP IR9022
+D 
+$ENDCMP
+#
+$CMP MA06-1J_C
+D 
+$ENDCMP
+#
+$CMP MA06-1J_P
+D 
+$ENDCMP
+#
+$CMP MA06-1J_N
+D 
+$ENDCMP
+#
+$CMP MA07-1J_C
+D 
+$ENDCMP
+#
+$CMP MA07-1J_P
+D 
+$ENDCMP
+#
+$CMP MA07-1J_N
+D 
+$ENDCMP
+#
+$CMP MA10-1J_C
+D 
+$ENDCMP
+#
+$CMP MA10-1J_P
+D 
+$ENDCMP
+#
+$CMP VOLT_BOOST
+D 
+$ENDCMP
+#
+$CMP NFC_MODULE_V3_I2C
+D 
+$ENDCMP
+#
+$CMP NFC_MODULE_V3_I2C_C
+D 
+$ENDCMP
+#
+$CMP BUZZER_J
+D 
+$ENDCMP
+#
+$CMP BUZZER_J_L
+D 
+$ENDCMP
+#
+$CMP BUZZER_J_R
+D 
+$ENDCMP
+#
+$CMP ST613-JACK
+D Switched mono jack, 3.5mm. 5mm high, input is centered around body, has a diameter of 6mm and protrudes 3mm.
+$ENDCMP
+#
+$CMP BATTERY-BOX
+D 
+$ENDCMP
+#
+$CMP ARD-PRO-MINI-ORIENTERING
+D 
+$ENDCMP
+#
+$CMP SK12D07-SLIDE-SWITCH
+D SPDT miniature switch with various shaft lengths. 4.7mm high
+$ENDCMP
+#
+$CMP PUSHBUTTON_2P_7MM
+D <b>Horizontal push button, various shaft lengths.</b> <p> 7x7.5mm is 7mm high <br> 6mm is 6mm high </p>
+$ENDCMP
+#
+$CMP PUSHBUTTON_2P_6MM
+D <b>Horizontal push button, various shaft lengths.</b> <p> 7x7.5mm is 7mm high <br> 6mm is 6mm high </p>
+$ENDCMP
+#
+$CMP CAP-HORIZ
+D 
+$ENDCMP
+#
+$CMP NFC_MODULE_V3_SPI
+D 
+$ENDCMP
+#
+$CMP NFC_MODULE_V3_SPI_NH
+D 
+$ENDCMP
+#
+$CMP DUPONT-PIN-90DEG
+D 
+$ENDCMP
+#
+$CMP BC857DS
+D PNP double transistor in an SOT457 (SC-74) plastic package. <p><author>AAL Eindhoven MK</author><hr><p>  <img src="http://www.nxp.com/img/NXP_logo.png">
+$ENDCMP
+#
+$CMP BC857BV
+D PNP double transistor in a SOT666 plastic package. NPN complement: BC847BV. <p><author>AAL Eindhoven MK</author><hr><p>  <img src="http://www.nxp.com/img/NXP_logo.png">
+$ENDCMP
+#
+$CMP BC847BS
+D NPN/NPN general-purpose transistor pair in a very small SOT363 (SC-88) Surface-Mounted Device (SMD) plastic package. <p><author>AAL Eindhoven MK</author><hr><p>  <img src="http://www.nxp.com/img/NXP_logo.png">
+$ENDCMP
+#
+$CMP BC847BV
+D NPN/NPN general-purpose transistor pair in a very small SOT363 (SC-88) Surface-Mounted Device (SMD) plastic package. <p><author>AAL Eindhoven MK</author><hr><p>  <img src="http://www.nxp.com/img/NXP_logo.png">
+$ENDCMP
+#
+$CMP BC847BV_S500
+D NPN/NPN general-purpose transistor pair in a very small SOT363 (SC-88) Surface-Mounted Device (SMD) plastic package. <p><author>AAL Eindhoven MK</author><hr><p>  <img src="http://www.nxp.com/img/NXP_logo.png">
+$ENDCMP
+#
+$CMP BC847BVN
+D NPN/NPN general-purpose transistor pair in a very small SOT363 (SC-88) Surface-Mounted Device (SMD) plastic package. <p><author>AAL Eindhoven MK</author><hr><p>  <img src="http://www.nxp.com/img/NXP_logo.png">
+$ENDCMP
+#
+$CMP BC847DS
+D NPN/NPN general-purpose transistor pair in a small SOT457 (SC-74) Surface-Mounted Device (SMD) plastic package. <p><author>AAL Eindhoven MK</author><hr><p>  <img src="http://www.nxp.com/img/NXP_logo.png">
+$ENDCMP
+#
+$CMP BC857BS
+D PNP double transistor in an SC-88; SOT363 plastic package. <p><author>AAL Eindhoven MK</author><hr><p>  <img src="http://www.nxp.com/img/NXP_logo.png">
+$ENDCMP
+#
+$CMP TL074J_D
+D <b>OP AMP</b>
+$ENDCMP
+#
+$CMP TL074J_P
+D <b>OP AMP</b>
+$ENDCMP
+#
+$CMP TL074J_T
+D <b>OP AMP</b>
+$ENDCMP
+#
+$CMP DG403C-J_J
+D <b>ANALOG SWITCH</b>
+$ENDCMP
+#
+$CMP DG403C-J_Y
+D <b>ANALOG SWITCH</b>
+$ENDCMP
+#
+$CMP DG403C-J_SL
+D <b>ANALOG SWITCH</b>
+$ENDCMP
+#
+$CMP DIN6-F-J
+D Female <b>CONNECTOR</b><p> 6 pins with shield, horizontal (DIN 45322)<p> NS is without screw holes
+$ENDCMP
+#
+$CMP DIN6-F-J_KD
+D Female <b>CONNECTOR</b><p> 6 pins with shield, horizontal (DIN 45322)<p> NS is without screw holes
+$ENDCMP
+#
+$CMP DIN6-F-J_NS
+D Female <b>CONNECTOR</b><p> 6 pins with shield, horizontal (DIN 45322)<p> NS is without screw holes
+$ENDCMP
+#
+$CMP DIN5-F-J
+D Female <b>CONNECTOR</b><p> 5 pins 90 deg. with shield, horizontal (DIN 41524)<p> NS is without screw holes
+$ENDCMP
+#
+$CMP DIN5-F-J_KD
+D Female <b>CONNECTOR</b><p> 5 pins 90 deg. with shield, horizontal (DIN 41524)<p> NS is without screw holes
+$ENDCMP
+#
+$CMP DIN5-F-J_NS
+D Female <b>CONNECTOR</b><p> 5 pins 90 deg. with shield, horizontal (DIN 41524)<p> NS is without screw holes
+$ENDCMP
+#
+$CMP 78L05_D
+D 5V voltage regulator
+$ENDCMP
+#
+$CMP 78L05_P
+D 5V voltage regulator
+$ENDCMP
+#
+$CMP 6N137-J_D
+D <b>MOTOROLA OPTO COUPLER</b>
+$ENDCMP
+#
+$CMP 6N137-J_DL
+D <b>MOTOROLA OPTO COUPLER</b>
+$ENDCMP
+#
+$CMP NOISE-2N3904
+D 2N3904 with the collector cut, used as a noise source
+$ENDCMP
+#
+$CMP CEM3340_J
+D CEM 3340 VCO
+$ENDCMP
+#
+$CMP DAC8830_S
+D <h1>Texas instruments DAC8830</h1>  <hr>  <p><a href="http://www.ti.com/lit/ds/symlink/dac8830.pdf">Datasheet</a> - <a href="http://www.ti.com/product/dac8830">Product page</a></p>  16-Bit SPI DAC, unbuffered
+$ENDCMP
+#
+$CMP DAC8830
+D <h1>Texas instruments DAC8830</h1>  <hr>  <p><a href="http://www.ti.com/lit/ds/symlink/dac8830.pdf">Datasheet</a> - <a href="http://www.ti.com/product/dac8830">Product page</a></p>  16-Bit SPI DAC, unbuffered
+$ENDCMP
+#
+$CMP MA14-1J_C
+D <b>PIN HEADER</b>
+$ENDCMP
+#
+$CMP MA14-1J_P
+D <b>PIN HEADER</b>
+$ENDCMP
+#
+$CMP MA14-1J_N
+D <b>PIN HEADER</b>
+$ENDCMP
+#
+$CMP PIC16F18346_SS
+D 
+$ENDCMP
+#
+$CMP PIC16F18346_SO
+D 
+$ENDCMP
+#
+$CMP PIC16F18346_P
+D 
+$ENDCMP
+#
+$CMP BA854W
+D Shottky barrier diode
+$ENDCMP
+#
+$CMP BA854AW
+D Shottky barrier dual diode
+$ENDCMP
+#
+$CMP BA854CW
+D Shottky barrier dual diode
+$ENDCMP
+#
+$CMP BA854SW
+D Shottky barrier dual diode
+$ENDCMP
+#
+$CMP ALIEXPRESS_JACK_1_4
+D Stereo jack from Ali Express: https://www.aliexpress.com/item/4000060487846.html?spm=a2g0s.9042311.0.0.573d4c4dBz98zZ
+$ENDCMP
+#
+$CMP TOGGLE-SWITCH-AKEYS_A
+D SPDT toggle switch
+$ENDCMP
+#
+$CMP PJ-320B-STEREO-JACK
+D PJ-320B Unswitched 3.5mm stereo jack. Is sold as a SMD component but can maybe be used as a through hole component as well
+$ENDCMP
+#
+$CMP PJ-320B-STEREO-JACK_NH
+D PJ-320B Unswitched 3.5mm stereo jack. Is sold as a SMD component but can maybe be used as a through hole component as well
+$ENDCMP
+#
+$CMP RN097N
+D RN097N, single carbon potentiometer, 9 mm, 15mm shaft
+$ENDCMP
+#
+$CMP ALPHA-16MM-POT
+D Alpha 16mm potentiometer, 6mm shaft
+$ENDCMP
+#
+$CMP ALPHA-16MM-DUAL-POT
+D Alpha Dual 16mm potentiometer, 6mm shaft
+$ENDCMP
+#
+$CMP CONN-IDC-10P_S
+D <b>10P IDC Header</b><p>
+$ENDCMP
+#
+$CMP CONN-IDC-10P_A
+D <b>10P IDC Header</b><p>
+$ENDCMP
+#
+$CMP CONN-IDC-10P_AN
+D <b>10P IDC Header</b><p>
+$ENDCMP
+#
+$CMP CONN-IDC-10P_SMD
+D <b>10P IDC Header</b><p>
+$ENDCMP
+#
+$CMP POT-ENDLESS_RV110
+D Alps potmeters<br> Combined RV112-FF endless pot and RV09 normal pot
+$ENDCMP
+#
+$CMP FLASH-W25Q128JV_P
+D Winbond 16MB Flash Memory
+$ENDCMP
+#
+$CMP FLASH-W25Q128JV_S
+D Winbond 16MB Flash Memory
+$ENDCMP
+#
+$CMP FLASH-W25Q128JV_F
+D Winbond 16MB Flash Memory
+$ENDCMP
+#
+$CMP DG419-J_P
+D Single switch with two inputs. SPDT
+$ENDCMP
+#
+$CMP DG419-J_S
+D Single switch with two inputs. SPDT
+$ENDCMP
+#
+$CMP RESISTOR_VARIABLE
+D Potentiometer used as a variable resistor between left leg and center
+$ENDCMP
+#
+$CMP RESISTOR_VARIABLE_3296X
+D Potentiometer used as a variable resistor between left leg and center
+$ENDCMP
+#
+$CMP DG308-J_P
+D DG308 Quad SPST normally open
+$ENDCMP
+#
+$CMP DG308-J_S
+D DG308 Quad SPST normally open
+$ENDCMP
+#
+$CMP PUSHBUTTON_12MM
+D <b>12 x 12 mm pushbutton switch</b>
+$ENDCMP
+#
+$CMP DIODE_SOD323
+D <b>DIODE</b>
+$ENDCMP
+#
+$CMP DIODE_SOT23
+D <b>DIODE</b>
+$ENDCMP
+#
+$CMP CONN-COAX
+D <b>BNC CONNECTOR</b><p> M/A COM<p> www.macom.com<p> distributor Farnell 149-452
+$ENDCMP
+#
+$CMP POT-RV09
+D <b>POTENTIOMETER</b><p> potentiometer, Alpha RV09
+$ENDCMP
+#
+$CMP MA19-1J
+D <b>PIN HEADER</b>
+$ENDCMP
+#
+$CMP DAC-MCP4921_D
+D 
+$ENDCMP
+#
+$CMP DAC-MCP4921_S
+D 
+$ENDCMP
+#
+$CMP SJ
+D SMD solder <b>JUMPER</b>
+$ENDCMP
+#
+$CMP SJ_W
+D SMD solder <b>JUMPER</b>
+$ENDCMP
+#
+$CMP +5V_5
+D <b>SUPPLY SYMBOL</b>
+$ENDCMP
+#
+$CMP +3V3_1
+D <b>SUPPLY SYMBOL</b>
+$ENDCMP
+#
+$CMP +3V3_2
+D <b>SUPPLY SYMBOL</b>
+$ENDCMP
+#
+$CMP +3V3_3
+D <b>SUPPLY SYMBOL</b>
+$ENDCMP
+#
+$CMP +3V3_4
+D <b>SUPPLY SYMBOL</b>
+$ENDCMP
+#
+$CMP +12V_1
+D <b>SUPPLY SYMBOL</b>
+$ENDCMP
+#
+$CMP +12V_2
+D <b>SUPPLY SYMBOL</b>
+$ENDCMP
+#
+$CMP XT30-J
+D XT30 connector
+$ENDCMP
+#
+$CMP MA14-1DJ
+D 
+$ENDCMP
+#
+$CMP MA14-1DJ_N
+D 
+$ENDCMP
+#
+$CMP MA24-1DJ
+D 
+$ENDCMP
+#
+$CMP MA24-1DJ_N
+D 
+$ENDCMP
+#
+$CMP MA04-1DJ_C
+D <b>PIN HEADER</b>
+$ENDCMP
+#
+$CMP MA04-1DJ_P
+D <b>PIN HEADER</b>
+$ENDCMP
+#
+$CMP MA04-1DJ_N
+D <b>PIN HEADER</b>
+$ENDCMP
+#
+$CMP TEENSY4.1-BARE
+D 
+$ENDCMP
+#
+$CMP AS3364_D
+D AS3364 quad linear VCA, CEM3360 style.  <br> CV is 0 to 2V<br> Vcc-Vee = 26V max, so +/-12V or +15V/-9V
+$ENDCMP
+#
+$CMP AS3364_M
+D AS3364 quad linear VCA, CEM3360 style.  <br> CV is 0 to 2V<br> Vcc-Vee = 26V max, so +/-12V or +15V/-9V
+$ENDCMP
+#
+$CMP LD1085V
+D 
+$ENDCMP
+#
+$CMP LD1085V_2
+D 
+$ENDCMP
+#
+$CMP LD1085V_3
+D 
+$ENDCMP
+#
+$CMP LM2991
+D 
+$ENDCMP
+#
+$CMP LM2991_V
+D 
+$ENDCMP
+#
+$CMP HEATSINK_SK95
+D TO-220 Heatsinks
+$ENDCMP
+#
+$CMP HEATSINK_XSD
+D TO-220 Heatsinks
+$ENDCMP
+#
+$CMP FLATSTIFT
+D Flatstift <br><br> https://datasheet.lcsc.com/lcsc/1810181718_TE-Connectivity-63849-1_C86469.pdf <br><br> JLCPCB: C86469, found under Connectors/Terminals
+$ENDCMP
+#
+$CMP 6639S
+D Bourns 6639S endless potentiometer
+$ENDCMP
+#
+$CMP DG411-J
+D Quad switch, normally closed
+$ENDCMP
+#
+$CMP DG413-J
+D Quad switch, half normally closed/half normally open. May be used as SPDT or DPDT
+$ENDCMP
+#
+$CMP DG413-J_T
+D Quad switch, half normally closed/half normally open. May be used as SPDT or DPDT
+$ENDCMP
+#
+$CMP DG412-J
+D Quad switch, normally open
+$ENDCMP
+#
+$CMP DG412-J_T
+D Quad switch, normally open
+$ENDCMP
+#
+$CMP DG417-J_P
+D Single switch, normally closed. SPST
+$ENDCMP
+#
+$CMP DG417-J_S
+D Single switch, normally closed. SPST
+$ENDCMP
+#
+$CMP DG418-J_P
+D Single switch, normally open. SPST
+$ENDCMP
+#
+$CMP DG418-J_S
+D Single switch, normally open. SPST
+$ENDCMP
+#
+$CMP DG403-2-J_J
+D Two  SPDT switches
+$ENDCMP
+#
+$CMP DG403-2-J_Y
+D Two  SPDT switches
+$ENDCMP
+#
+$CMP DG405-J_J
+D Two  DPST switches
+$ENDCMP
+#
+$CMP DG405-J_Y
+D Two  DPST switches
+$ENDCMP
+#
+$CMP DG401-J_J
+D Two  SPST switches
+$ENDCMP
+#
+$CMP DG401-J_Y
+D Two  SPST switches
+$ENDCMP
+#
+$CMP DG413-SPDT-J
+D Quad switch, half normally closed/half normally open. Configured as two SPDTs
+$ENDCMP
+#
+$CMP DG413-SPDT-SPST-J
+D Quad switch, half normally closed/half normally open. Configured as one SPDT and two SPSTs
+$ENDCMP
+#
+$CMP PCA9500_PW
+D <b>PCA9500</b><br><br> 8bit I/O / port expander with 2-kbit EEPROM<br><br> Drop-in replacement for PCF8574<br><br> <a href="https://www.nxp.com/docs/en/data-sheet/PCA9500.pdf">https://www.nxp.com/docs/en/data-sheet/PCA9500.pdf</a>
+$ENDCMP
+#
+$CMP PCA9535_PW
+D 16ch i/o expander.<br> <br> CD and CPW variants have open drain output and require external pull-up resistors <br><br> Interrupt output requires external pull-up resistor for all variants.<br><br> <a href="https://www.nxp.com/docs/en/data-sheet/PCA9535_PC
+$ENDCMP
+#
+$CMP PCA9535_CPW
+D 16ch i/o expander.<br> <br> CD and CPW variants have open drain output and require external pull-up resistors <br><br> Interrupt output requires external pull-up resistor for all variants.<br><br> <a href="https://www.nxp.com/docs/en/data-sheet/PCA9535_PC
+$ENDCMP
+#
+$CMP PCA9535_D
+D 16ch i/o expander.<br> <br> CD and CPW variants have open drain output and require external pull-up resistors <br><br> Interrupt output requires external pull-up resistor for all variants.<br><br> <a href="https://www.nxp.com/docs/en/data-sheet/PCA9535_PC
+$ENDCMP
+#
+$CMP PCA9535_CD
+D 16ch i/o expander.<br> <br> CD and CPW variants have open drain output and require external pull-up resistors <br><br> Interrupt output requires external pull-up resistor for all variants.<br><br> <a href="https://www.nxp.com/docs/en/data-sheet/PCA9535_PC
+$ENDCMP
+#
+$CMP PCA9539_PW
+D <b>16ch i/o expander.</b> <br> <br> RPW version resets only internal statemachine to get out of stuck i2c-bus, other versions also reset outputs.<br><br> Interrupt output requires external pull-up resistor for all variants. <br><br> <a href="https://www.n
+$ENDCMP
+#
+$CMP PCA9539_RPW
+D <b>16ch i/o expander.</b> <br> <br> RPW version resets only internal statemachine to get out of stuck i2c-bus, other versions also reset outputs.<br><br> Interrupt output requires external pull-up resistor for all variants. <br><br> <a href="https://www.n
+$ENDCMP
+#
+$CMP PCA9539_D
+D <b>16ch i/o expander.</b> <br> <br> RPW version resets only internal statemachine to get out of stuck i2c-bus, other versions also reset outputs.<br><br> Interrupt output requires external pull-up resistor for all variants. <br><br> <a href="https://www.n
+$ENDCMP
+#
+$CMP PCA9554_PW
+D <b>PCA9554</b><br><br> 8bit I/O / port expander with interrupt<br><br> Pin compatible with PCF8574 but requires software changes<br><br> <a href="https://www.nxp.com/docs/en/data-sheet/PCA9500.pdf">https://www.nxp.com/docs/en/data-sheet/PCA9500.pdf</a>
+$ENDCMP
+#
+$CMP MA07-2WJ
+D <b>PIN HEADER</b>
+$ENDCMP
+#
+$CMP MA05-2WJ
+D <b>PIN HEADER</b>
+$ENDCMP
+#
+$CMP AD5668
+D 
+$ENDCMP
+#
+$CMP DAC8565
+D Texas Instruments DAC8565<br/> 4 channel 16 bit DAC, SPI <p> 50MHz SPI @ 5v<br> 25MHz SPI @ 3.3v </p> <p> Connect AVdd to IOVdd </p>
+$ENDCMP
+#
+$CMP DAC8565_D
+D Texas Instruments DAC8565<br/> 4 channel 16 bit DAC, SPI <p> 50MHz SPI @ 5v<br> 25MHz SPI @ 3.3v </p> <p> Connect AVdd to IOVdd </p>
+$ENDCMP
+#
+$CMP DAC8565_F
+D Texas Instruments DAC8565<br/> 4 channel 16 bit DAC, SPI <p> 50MHz SPI @ 5v<br> 25MHz SPI @ 3.3v </p> <p> Connect AVdd to IOVdd </p>
+$ENDCMP
+#
+$CMP LM75_D
+D LM75A Temperature sensor
+$ENDCMP
+#
+$CMP LM75_P
+D LM75A Temperature sensor
+$ENDCMP
+#
+$CMP TEENSY4.0-BARE
+D Teensy 4.0 device including POGO pins for pins 24 - 33, but not yet pins for D+ and D-.  Symbol layout is what works for me and may not suite everyone... that can be added or additional symbols can be created to be used in a modilied davie name.
+$ENDCMP
+#
+$CMP 1N5817
+D <b>SCHOTTKY BARRIER RECTIFIER
+$ENDCMP
+#
+$CMP MCP9700_TT
+D 
+$ENDCMP
+#
+$CMP MCP9700_TO
+D 
+$ENDCMP
+#
+$CMP MA11-1J_C
+D 
+$ENDCMP
+#
+$CMP MA11-1J_P
+D 
+$ENDCMP
+#
+$CMP WJ300V-5.0-3P
+D 3p screw terminal<br> Ningbo Kangnex Elec<br> WJ300V-5.0-3P<br> JLCPCB: C8467<br> 5mm pin pitch
+$ENDCMP
+#
+$CMP VOLTMETER
+D 
+$ENDCMP
+#
+$CMP CH446Q
+D 8x16 matrix analog switch chip, contains 128 analog switches, used for arbitrary routing of 8x16 signal channels. <br> CH446 supports 4V to 12V single supply voltage, and supports +5V and -7V dual power supply voltage. <br> The ON resistance is not greate
+$ENDCMP
+#
+$CMP 79L_05_F
+D <b>NEGATIVE-VOLTAGE REGULATORS</b><p> Output up to 100 mA<br>
+$ENDCMP
+#
+$CMP 79L_08_F
+D <b>NEGATIVE-VOLTAGE REGULATORS</b><p> Output up to 100 mA<br>
+$ENDCMP
+#
+$CMP 79L_09_F
+D <b>NEGATIVE-VOLTAGE REGULATORS</b><p> Output up to 100 mA<br>
+$ENDCMP
+#
+$CMP 79L_10_F
+D <b>NEGATIVE-VOLTAGE REGULATORS</b><p> Output up to 100 mA<br>
+$ENDCMP
+#
+$CMP 79L_12_F
+D <b>NEGATIVE-VOLTAGE REGULATORS</b><p> Output up to 100 mA<br>
+$ENDCMP
+#
+$CMP 79L_15_F
+D <b>NEGATIVE-VOLTAGE REGULATORS</b><p> Output up to 100 mA<br>
+$ENDCMP
+#
+$CMP R-EU__R0402
+D <B>RESISTOR</B>, European symbol
+$ENDCMP
+#
+$CMP R-EU__R0603
+D <B>RESISTOR</B>, European symbol
+$ENDCMP
+#
+$CMP R-EU__R0805
+D <B>RESISTOR</B>, European symbol
+$ENDCMP
+#
+$CMP R-EU__R0805W
+D <B>RESISTOR</B>, European symbol
+$ENDCMP
+#
+$CMP R-EU__R1206
+D <B>RESISTOR</B>, European symbol
+$ENDCMP
+#
+$CMP R-EU__R1206W
+D <B>RESISTOR</B>, European symbol
+$ENDCMP
+#
+$CMP R-EU__R1210
+D <B>RESISTOR</B>, European symbol
+$ENDCMP
+#
+$CMP R-EU__R1210W
+D <B>RESISTOR</B>, European symbol
+$ENDCMP
+#
+$CMP R-EU__R2010
+D <B>RESISTOR</B>, European symbol
+$ENDCMP
+#
+$CMP R-EU__R2010W
+D <B>RESISTOR</B>, European symbol
+$ENDCMP
+#
+$CMP R-EU__R2012
+D <B>RESISTOR</B>, European symbol
+$ENDCMP
+#
+$CMP R-EU__R2012W
+D <B>RESISTOR</B>, European symbol
+$ENDCMP
+#
+$CMP R-EU__R2512
+D <B>RESISTOR</B>, European symbol
+$ENDCMP
+#
+$CMP R-EU__R2512W
+D <B>RESISTOR</B>, European symbol
+$ENDCMP
+#
+$CMP R-EU__R3216
+D <B>RESISTOR</B>, European symbol
+$ENDCMP
+#
+$CMP R-EU__R3216W
+D <B>RESISTOR</B>, European symbol
+$ENDCMP
+#
+$CMP MA16-2WJ
+D <b>PIN HEADER</b>
+$ENDCMP
+#
+$CMP DG408D-J_D
+D <b>ANALOG MULTIPLEXER</b>
+$ENDCMP
+#
+$CMP DG408D-J_T
+D <b>ANALOG MULTIPLEXER</b>
+$ENDCMP
+#
+$CMP MA17-1J_N
+D 
+$ENDCMP
+#
+$CMP MA17-1J_P
+D 
+$ENDCMP
+#
+$CMP LM311_N
+D <b>COMPARATOR</b>
+$ENDCMP
+#
+$CMP LM311_D
+D <b>COMPARATOR</b>
+$ENDCMP
+#
+$CMP LM311_T
+D <b>COMPARATOR</b>
+$ENDCMP
+#
+$CMP MA16-1J_P
+D 
+$ENDCMP
+#
+$CMP MA16-1J_N
+D 
+$ENDCMP
+#
+$CMP ADS1115
+D Texas Instruments ADS1115 4 channel I2C ADC
+$ENDCMP
+#
+$CMP SJ-CON
+D Solder jumper with cuttable connection between poles
+$ENDCMP
+#
+$CMP MA22-1J_N
+D <b>PIN HEADER</b>
+$ENDCMP
+#
+$CMP MA22-1J_C
+D <b>PIN HEADER</b>
+$ENDCMP
+#
+$CMP MA22-1J_P
+D <b>PIN HEADER</b>
+$ENDCMP
+#
+$CMP MA15-2J
+D 
+$ENDCMP
+#
+$CMP SN74LVC2T45
+D <b>SN74LVC2T45</b> <br> <br> Dual-bit dual-supply bus transceiver with configurable voltage translation and 3-state outputs<br><br>  Single-direction 3.3V to 5V / 5V to 3.3V voltage translator
+$ENDCMP
+#
+$CMP H11L_M1
+D <b>6-Pin DIP Optocoupler</b><p> Source: http://www.fairchildsemi.com/ds/H1/H11L2-M.pdf
+$ENDCMP
+#
+$CMP H11L_M2
+D <b>6-Pin DIP Optocoupler</b><p> Source: http://www.fairchildsemi.com/ds/H1/H11L2-M.pdf
+$ENDCMP
+#
+$CMP H11L_M3
+D <b>6-Pin DIP Optocoupler</b><p> Source: http://www.fairchildsemi.com/ds/H1/H11L2-M.pdf
+$ENDCMP
+#
+$CMP H11L_M1_S
+D <b>6-Pin DIP Optocoupler</b><p> Source: http://www.fairchildsemi.com/ds/H1/H11L2-M.pdf
+$ENDCMP
+#
+$CMP H11L_M2_S
+D <b>6-Pin DIP Optocoupler</b><p> Source: http://www.fairchildsemi.com/ds/H1/H11L2-M.pdf
+$ENDCMP
+#
+$CMP H11L_M3_S
+D <b>6-Pin DIP Optocoupler</b><p> Source: http://www.fairchildsemi.com/ds/H1/H11L2-M.pdf
+$ENDCMP
+#
+$CMP H11L_M1_T
+D <b>6-Pin DIP Optocoupler</b><p> Source: http://www.fairchildsemi.com/ds/H1/H11L2-M.pdf
+$ENDCMP
+#
+$CMP H11L_M2_T
+D <b>6-Pin DIP Optocoupler</b><p> Source: http://www.fairchildsemi.com/ds/H1/H11L2-M.pdf
+$ENDCMP
+#
+$CMP H11L_M3_T
+D <b>6-Pin DIP Optocoupler</b><p> Source: http://www.fairchildsemi.com/ds/H1/H11L2-M.pdf
+$ENDCMP
+#
+$CMP PJ-3200-STEREO-JACK
+D PJ-3200 Unswitched 3.5mm stereo jack.
+$ENDCMP
+#
+$CMP URA2412YMD
+D 9-36 to +/-12V DC-to-DC regulator
+$ENDCMP
+#
+$CMP URB2405YMD
+D 9-36V to 5V regulator
+$ENDCMP
+#
+#End Doc Library

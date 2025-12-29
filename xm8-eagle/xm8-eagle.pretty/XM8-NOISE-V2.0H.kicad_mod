@@ -1,0 +1,399 @@
+(footprint "XM8-NOISE-V2.0H"
+	(version 20241229)
+	(generator "pcbnew")
+	(generator_version "9.0")
+	(layer "F.Cu")
+	(descr "Xonik Triple noise, horizontal mount")
+	(property "Reference" ""
+		(at 0 0 0)
+		(layer "F.SilkS")
+		(uuid "a59e55f7-9e33-45e5-bf00-a18b0c6e3a7b")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(uuid "570c38ea-bd0a-4714-bcda-9d78508bf314")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "9360c10f-0d90-48d6-bee6-7b6ae4b52fee")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "78284fa8-55f6-4c03-8043-7e61b83ceb7b")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(fp_line
+		(start -17.78 -22.86)
+		(end -17.78 3.175)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "34917474-f505-4a2f-b858-e5d1c843e900")
+	)
+	(fp_line
+		(start -17.78 3.175)
+		(end 12.065 3.175)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "65f015d3-0922-4822-b84e-ed633c49d279")
+	)
+	(fp_line
+		(start -8.5725 -2.54)
+		(end -8.5725 -1.5875)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "332840bb-e04a-4f20-9023-b17f548f8785")
+	)
+	(fp_line
+		(start -4.1275 -2.54)
+		(end -8.5725 -2.54)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "4f58851b-485e-483e-89d8-01b202ec1567")
+	)
+	(fp_line
+		(start -4.1275 -2.54)
+		(end -4.1275 -1.5875)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "39eba913-93d3-41b3-9beb-94e19ecd6f9e")
+	)
+	(fp_line
+		(start 12.065 -22.86)
+		(end -17.78 -22.86)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "15dfd972-18d6-4f59-96df-b012a8493423")
+	)
+	(fp_line
+		(start 12.065 3.175)
+		(end 12.065 -22.86)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "f7079c5f-062e-4a1a-ad12-d2048ae70e87")
+	)
+	(fp_poly
+		(pts
+			(xy -17.8562 -16.643537) (xy -17.8562 -22.9362) (xy -11.563537 -22.9362)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill yes)
+		(layer "F.SilkS")
+		(uuid "7a6cd82d-c822-4e18-8d54-0947fe70768a")
+	)
+	(fp_circle
+		(center -13.0175 -11.43)
+		(end -10.0175 -11.43)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "775d7a30-b3a7-40f9-a2de-34d7e58989ec")
+	)
+	(fp_text user "+15V"
+		(at 5.3975 -1.5875 90)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "03843aa6-46e4-48fc-8e18-bdb11197c537")
+		(effects
+			(font
+				(size 0.93472 0.93472)
+				(thickness 0.08128)
+			)
+			(justify left bottom)
+		)
+	)
+	(fp_text user "In"
+		(at -9.8425 -1.5875 90)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "0b4ce0f7-4ba1-4a2d-a027-867314432bef")
+		(effects
+			(font
+				(size 0.93472 0.93472)
+				(thickness 0.08128)
+			)
+			(justify left bottom)
+		)
+	)
+	(fp_text user "-15V"
+		(at 7.9375 -1.5875 90)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "1c410220-6333-46bb-a67c-8e347d1212db")
+		(effects
+			(font
+				(size 0.93472 0.93472)
+				(thickness 0.08128)
+			)
+			(justify left bottom)
+		)
+	)
+	(fp_text user "Triple noise"
+		(at 10.6934 -21.4249 180)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "3a9e844f-d22f-4027-9747-0022d0b2b811")
+		(effects
+			(font
+				(size 1.63576 1.63576)
+				(thickness 0.14224)
+			)
+			(justify left bottom)
+		)
+	)
+	(fp_text user "White"
+		(at -2.2225 -1.5875 90)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "5c2cdcec-974c-45fb-a696-f65707428b23")
+		(effects
+			(font
+				(size 0.93472 0.93472)
+				(thickness 0.08128)
+			)
+			(justify left bottom)
+		)
+	)
+	(fp_text user "Red"
+		(at 2.8575 -1.5875 90)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "c39f3527-6abd-44a4-985a-17cca147f1e3")
+		(effects
+			(font
+				(size 0.93472 0.93472)
+				(thickness 0.08128)
+			)
+			(justify left bottom)
+		)
+	)
+	(fp_text user "50k\nTrim"
+		(at -5.08 -3.175 90)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "c9b4159e-0aaa-4c76-80e8-4fde329cd4cc")
+		(effects
+			(font
+				(size 0.93472 0.93472)
+				(thickness 0.08128)
+			)
+			(justify left bottom)
+		)
+	)
+	(fp_text user "AGND"
+		(at 10.4775 -1.5875 90)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "df3678c7-3d01-48f9-a51d-fb1ad2a4e8f2")
+		(effects
+			(font
+				(size 0.93472 0.93472)
+				(thickness 0.08128)
+			)
+			(justify left bottom)
+		)
+	)
+	(fp_text user "Pink"
+		(at 0.3175 -1.5875 90)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "fde08be5-a05d-4141-b4f4-7466c9eb7de4")
+		(effects
+			(font
+				(size 0.93472 0.93472)
+				(thickness 0.08128)
+			)
+			(justify left bottom)
+		)
+	)
+	(pad "" np_thru_hole circle
+		(at -13.0175 -11.43)
+		(size 3.2 3.2)
+		(drill 3.2)
+		(layers "*.Cu" "*.Mask")
+		(uuid "76d34bf3-041b-4a85-bc0b-d10f03d64bbe")
+	)
+	(pad "1" thru_hole oval
+		(at -10.16 0 270)
+		(size 3.048 1.524)
+		(drill 1.016
+			(offset 0.762 0)
+		)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(solder_mask_margin 0.1016)
+		(thermal_bridge_angle 0)
+		(uuid "4dcbc2b8-3368-44a5-a2d8-6542e5ed883c")
+	)
+	(pad "2" thru_hole oval
+		(at -7.62 0 270)
+		(size 3.048 1.524)
+		(drill 1.016
+			(offset 0.762 0)
+		)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(solder_mask_margin 0.1016)
+		(thermal_bridge_angle 0)
+		(uuid "c10cc1b3-fc04-4ef8-bb10-fe0bd6f1f9eb")
+	)
+	(pad "3" thru_hole oval
+		(at -5.08 0 270)
+		(size 3.048 1.524)
+		(drill 1.016
+			(offset 0.762 0)
+		)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(solder_mask_margin 0.1016)
+		(thermal_bridge_angle 0)
+		(uuid "7e3f5476-4ef9-4466-bca8-1cd1746e461f")
+	)
+	(pad "4" thru_hole oval
+		(at -2.54 0 270)
+		(size 3.048 1.524)
+		(drill 1.016
+			(offset 0.762 0)
+		)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(solder_mask_margin 0.1016)
+		(thermal_bridge_angle 0)
+		(uuid "21b1fae4-c0e1-4205-8fc8-bff8b3aaa74c")
+	)
+	(pad "5" thru_hole oval
+		(at 0 0 270)
+		(size 3.048 1.524)
+		(drill 1.016
+			(offset 0.762 0)
+		)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(solder_mask_margin 0.1016)
+		(thermal_bridge_angle 0)
+		(uuid "786ccee0-df77-479c-ad2d-f160c7be684a")
+	)
+	(pad "6" thru_hole oval
+		(at 2.54 0 270)
+		(size 3.048 1.524)
+		(drill 1.016
+			(offset 0.762 0)
+		)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(solder_mask_margin 0.1016)
+		(thermal_bridge_angle 0)
+		(uuid "90fc4c2c-3f5b-456b-80cc-086b1a369237")
+	)
+	(pad "7" thru_hole oval
+		(at 5.08 0 270)
+		(size 3.048 1.524)
+		(drill 1.016
+			(offset 0.762 0)
+		)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(solder_mask_margin 0.1016)
+		(thermal_bridge_angle 0)
+		(uuid "3be21ebc-9198-4a35-a139-290b8efcde58")
+	)
+	(pad "8" thru_hole oval
+		(at 7.62 0 270)
+		(size 3.048 1.524)
+		(drill 1.016
+			(offset 0.762 0)
+		)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(solder_mask_margin 0.1016)
+		(thermal_bridge_angle 0)
+		(uuid "b6e4f2ad-c98d-4578-a7ba-204018d90e26")
+	)
+	(pad "9" thru_hole oval
+		(at 10.16 0 270)
+		(size 3.048 1.524)
+		(drill 1.016
+			(offset 0.762 0)
+		)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(solder_mask_margin 0.1016)
+		(thermal_bridge_angle 0)
+		(uuid "a9e5376c-2577-4ef1-be89-5d306d103c61")
+	)
+	(pad "TB" thru_hole oval
+		(at -14.9225 0 90)
+		(size 3.048 1.524)
+		(drill 1.016)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(solder_mask_margin 0.1016)
+		(thermal_bridge_angle 0)
+		(uuid "7782dabf-79d0-49ad-823b-845c8e5f1082")
+	)
+	(pad "TE" thru_hole oval
+		(at -12.3825 0 90)
+		(size 3.048 1.524)
+		(drill 1.016)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(solder_mask_margin 0.1016)
+		(thermal_bridge_angle 0)
+		(uuid "9a89def2-6ea3-452b-80d8-11b60efcfb66")
+	)
+	(embedded_fonts no)
+)

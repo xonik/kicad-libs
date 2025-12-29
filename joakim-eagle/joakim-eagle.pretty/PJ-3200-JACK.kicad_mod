@@ -1,0 +1,207 @@
+(footprint "PJ-3200-JACK"
+	(version 20241229)
+	(generator "pcbnew")
+	(generator_version "9.0")
+	(layer "F.Cu")
+	(descr "PJ-3200 3.5mm jack.")
+	(property "Reference" ""
+		(at 0 0 0)
+		(layer "F.SilkS")
+		(uuid "aeaac0a6-b51b-4991-93d6-6545ba601850")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(uuid "275d1d0e-4ffa-454c-8375-314ff51f227e")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "d7aeb9b4-6de5-4088-ba24-239034eecaa5")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "df595db8-ba63-4fbb-ac09-93f472ffcb69")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(fp_line
+		(start 0 3)
+		(end 0 -3)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "eded3547-1092-4c7c-89be-f7fc390f5580")
+	)
+	(fp_line
+		(start 0 3)
+		(end 11.3 3)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "6d2949b3-15fc-44b7-9b2c-9cd2b08ec487")
+	)
+	(fp_line
+		(start 11.3 -3)
+		(end 0 -3)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "6a11f8c7-28dd-4575-b04c-c6e0fd453ffc")
+	)
+	(fp_line
+		(start 11.3 3)
+		(end 11.3 -3)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "9f46cc6c-b7ae-4bce-a313-653983d830cc")
+	)
+	(fp_line
+		(start -2.7 -2.5)
+		(end -2.7 2.5)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "5055c2a1-6614-4c36-9b26-6795bc2ec8f6")
+	)
+	(fp_line
+		(start -2.7 -2.5)
+		(end 0 -2.5)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "ddbe8bfe-8f5e-429f-a601-424be63fd5b4")
+	)
+	(fp_line
+		(start -2.7 2.5)
+		(end 0 2.5)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "fe7b2681-ad37-48f9-aa60-9d2288533c1f")
+	)
+	(fp_text user "S"
+		(at 3.8 2.6 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "6fe6d83a-0161-42f0-a436-09501e690827")
+		(effects
+			(font
+				(size 1.1684 1.1684)
+				(thickness 0.1016)
+			)
+			(justify left bottom)
+		)
+	)
+	(fp_text user "T"
+		(at 9.884 0.695 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "72e2b808-e53a-4cd7-ab86-50abff8ff61b")
+		(effects
+			(font
+				(size 1.1684 1.1684)
+				(thickness 0.1016)
+			)
+			(justify left bottom)
+		)
+	)
+	(fp_text user "R"
+		(at 5.755 -1.373 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "91616fae-5fbb-47bb-8d7f-a036905e3ad5")
+		(effects
+			(font
+				(size 1.1684 1.1684)
+				(thickness 0.1016)
+			)
+			(justify left bottom)
+		)
+	)
+	(pad "" np_thru_hole circle
+		(at 2.1 0)
+		(size 1.2 1.2)
+		(drill 1.2)
+		(layers "*.Cu" "*.Mask")
+		(uuid "9f084ac4-3ac5-4b86-95bf-97beaac177a7")
+	)
+	(pad "" np_thru_hole circle
+		(at 8.1 0)
+		(size 1.2 1.2)
+		(drill 1.2)
+		(layers "*.Cu" "*.Mask")
+		(uuid "2750fbff-5927-49b9-b6fb-fc3ec845db71")
+	)
+	(pad "R" thru_hole circle
+		(at 4.1 -2.4)
+		(size 1.95 1.95)
+		(drill 1.3)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(solder_mask_margin 0.1016)
+		(thermal_bridge_angle 0)
+		(uuid "5c7f1d97-7a98-4c46-9b97-ff62d750ab67")
+	)
+	(pad "S" thru_hole circle
+		(at 2.1 2.4)
+		(size 1.95 1.95)
+		(drill 1.3)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(solder_mask_margin 0.1016)
+		(thermal_bridge_angle 0)
+		(uuid "93c78a26-537b-49c1-98a3-5a103ff3b391")
+	)
+	(pad "T" thru_hole circle
+		(at 9.1 2.4)
+		(size 1.95 1.95)
+		(drill 1.3)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(solder_mask_margin 0.1016)
+		(thermal_bridge_angle 0)
+		(uuid "d9cf2348-0f3f-4eac-b828-a3b113f209c9")
+	)
+	(embedded_fonts no)
+)

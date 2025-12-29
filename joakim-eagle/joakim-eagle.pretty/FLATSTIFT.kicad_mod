@@ -1,0 +1,130 @@
+(footprint "FLATSTIFT"
+	(version 20241229)
+	(generator "pcbnew")
+	(generator_version "9.0")
+	(layer "F.Cu")
+	(descr "Flatstift\n\nhttps://datasheet.lcsc.com/lcsc/1810181718_TE-Connectivity-63849-1_C86469.pdf\n\nJLCPCB: C86469, found under Connectors/Terminals")
+	(property "Reference" ""
+		(at 0 0 0)
+		(layer "F.SilkS")
+		(uuid "6f7b58a0-7564-48a6-ae34-201587384223")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(uuid "50cb6728-ee41-4a15-8f9c-6ba3c2b4a89e")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "dfdafd67-3be6-4d77-99e3-ccd20311e55a")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "6ecf6c99-acc6-44a7-abd6-1b9bfc976317")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(fp_line
+		(start -3.96 -0.42)
+		(end -3.96 0.42)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "6feee497-125e-4c93-9f67-41d39500e404")
+	)
+	(fp_line
+		(start 3.96 -0.42)
+		(end 3.96 0.42)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "b90ddc3b-5b32-4543-ac9e-7e44cc606ec2")
+	)
+	(fp_poly
+		(pts
+			(xy -1.27 0.42) (xy 1.27 0.42) (xy 1.27 -0.42) (xy -1.27 -0.42)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill yes)
+		(layer "F.SilkS")
+		(uuid "b37423ca-984c-4a95-a531-a572c4547bcd")
+	)
+	(fp_poly
+		(pts
+			(xy -0.42 0.42) (xy -1.26 0.42) (xy -1.26 1.56) (xy -0.42 1.56)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill yes)
+		(layer "F.SilkS")
+		(uuid "22fb25b5-95c6-4940-918c-bd3c419ea86e")
+	)
+	(fp_poly
+		(pts
+			(xy 0.42 -0.42) (xy 1.26 -0.42) (xy 1.26 -1.56) (xy 0.42 -1.56)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill yes)
+		(layer "F.SilkS")
+		(uuid "7f5de284-a7a4-4ef8-9980-4a0ecbd1062e")
+	)
+	(pad "F" thru_hole oval
+		(at -2.54 0)
+		(size 4.5 2.25)
+		(drill 1.5)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(solder_mask_margin 0.1016)
+		(thermal_bridge_angle 0)
+		(uuid "e0b04587-0e1f-4f1e-bb8e-3dda2a2cc91b")
+	)
+	(pad "F2" thru_hole oval
+		(at 2.54 0)
+		(size 4.5 2.25)
+		(drill 1.5)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(solder_mask_margin 0.1016)
+		(thermal_bridge_angle 0)
+		(uuid "35ce935d-96a3-48cd-86f3-f579f20abe84")
+	)
+	(embedded_fonts no)
+)

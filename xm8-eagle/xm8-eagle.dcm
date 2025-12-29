@@ -1,0 +1,231 @@
+EESchema-DOCLIB  Version 2.0
+#
+$CMP DCO-V1.4
+D Xonik DCO v1.4
+$ENDCMP
+#
+$CMP VCO-V1.0
+D Xonik CEM3340 based VCO v1.0
+$ENDCMP
+#
+$CMP DISTORTION-V1.0_V
+D Xonik Hard/Soft clipping distortion
+$ENDCMP
+#
+$CMP DISTORTION-V1.0_H
+D Xonik Hard/Soft clipping distortion
+$ENDCMP
+#
+$CMP SWAPPABLE-VCF-V1.0_H
+D Xonik Swappable Filter
+$ENDCMP
+#
+$CMP SWAPPABLE-VCF-V1.0_V
+D Xonik Swappable Filter
+$ENDCMP
+#
+$CMP 4SH-HQ-V1.0_H
+D 4ch CV sample & hold with hysteresis and power line filtering
+$ENDCMP
+#
+$CMP 4SH-HQ-V1.0_V
+D 4ch CV sample & hold with hysteresis and power line filtering
+$ENDCMP
+#
+$CMP 4SH_-V1.0
+D 4 channel CV sample & hold
+$ENDCMP
+#
+$CMP 4SH_-V2.0
+D 4 channel CV sample & hold
+$ENDCMP
+#
+$CMP NOISE-V2.0_H
+D Xonik triple noise
+$ENDCMP
+#
+$CMP NOISE-V2.0_V
+D Xonik triple noise
+$ENDCMP
+#
+$CMP RING-MOD-V2.0_V
+D Xonik Ring Modulator v2.0
+$ENDCMP
+#
+$CMP RING-MOD-V2.0_H
+D Xonik Ring Modulator v2.0
+$ENDCMP
+#
+$CMP 4EXP-VCA-2164_V
+D 4 channel exponential VCA, based on the 2164
+$ENDCMP
+#
+$CMP 4CH-MIXER-2164_V
+D Xonik 4 channel voltage controlled exponential mixer with external input
+$ENDCMP
+#
+$CMP WAVESHAPER-V2.1_H
+D Xonik waveshaper and sub-oscillator v2.1
+$ENDCMP
+#
+$CMP WAVESHAPER-V2.1
+D Xonik waveshaper and sub-oscillator v2.1
+$ENDCMP
+#
+$CMP SVF-V1.1_H
+D Xonik State variable filter v1.1
+$ENDCMP
+#
+$CMP SVF-V1.1_V
+D Xonik State variable filter v1.1
+$ENDCMP
+#
+$CMP SVF-CELL-V1.0_H
+D 
+$ENDCMP
+#
+$CMP SVF-CELL-V1.0_V
+D 
+$ENDCMP
+#
+$CMP SVF-CV-V1.0_V
+D 
+$ENDCMP
+#
+$CMP SVF-CV-V1.0_H
+D 
+$ENDCMP
+#
+$CMP 4CH-MIXER-2164-2_V
+D Xonik 4 channel voltage controlled exponential mixer with external input
+$ENDCMP
+#
+$CMP RECON-FILTER-V1.1
+D 
+$ENDCMP
+#
+$CMP 4CH-MIXER-3364
+D Xonik 4 channel voltage controlled linear mixer with external input
+$ENDCMP
+#
+$CMP 4CH-MIXER-3364-2
+D Xonik 4 channel voltage controlled linear mixer with external input
+$ENDCMP
+#
+$CMP WAVEFORM-MIXER-3364
+D Xonik voltage controlled waveshape mixer with pulse cv output<br><br> NB: not +/-15V compatible, use +/-12V only!
+$ENDCMP
+#
+$CMP 4LIN-VCA-3364
+D 4 channel linear VCA, based on the AS3364
+$ENDCMP
+#
+$CMP 4LIN-INV-VCA-3364
+D 4 channel linear inverting VCA, based on the AS3364
+$ENDCMP
+#
+$CMP BITCRUSHER-V1.0
+D CV controlled bitcrusher with reconstruction filter
+$ENDCMP
+#
+$CMP WAVEFORM-MIXER-VCA-3364
+D Xonik voltage controlled waveshape mixer with pulse cv output <br> and two separate VCAs<br><br>   NB: not +/-15V compatible, use +/-12V only!
+$ENDCMP
+#
+$CMP DISTORTION-V1.3
+D Xonik Soft clipping distortion v1.3<br> No internal gain, output needs to be amplified 11 times to get unity gain<br> Is designed for +/-12V but runs from +/-15V as well
+$ENDCMP
+#
+$CMP DISTORTION-V1.4
+D Xonik Soft clipping distortion v1.4<br> Internal gain, output is at unity gain and not inverted<br> Is designed for +/-12V but runs from +/-15V as well
+$ENDCMP
+#
+$CMP BUS-MIXER-V1_.0V
+D Pre filter source/fx mixer  6 channel input / two bus output + 2 fx in/out with separate wet/dry amps for both busses
+$ENDCMP
+#
+$CMP BUS-MIXER-V1_.2V
+D Pre filter source/fx mixer  6 channel input / two bus output + 2 fx in/out with separate wet/dry amps for both busses
+$ENDCMP
+#
+$CMP BUS-MIXER-V1_.2H
+D Pre filter source/fx mixer  6 channel input / two bus output + 2 fx in/out with separate wet/dry amps for both busses
+$ENDCMP
+#
+$CMP SVF-CELL-V1.1_H
+D Requires 47k resistor on pos input
+$ENDCMP
+#
+$CMP SVF-CELL-V1.1_V
+D Requires 47k resistor on pos input
+$ENDCMP
+#
+$CMP SVF-CV-V1.1
+D 
+$ENDCMP
+#
+$CMP SVF-CELL-V1.2
+D 
+$ENDCMP
+#
+$CMP RM-NOISE-V1.0
+D 
+$ENDCMP
+#
+$CMP RM-NOISE-V1.0_N
+D 
+$ENDCMP
+#
+$CMP RM-NOISE-DIST-V1.0_.0
+D 
+$ENDCMP
+#
+$CMP RM-NOISE-DIST-V1.0_.0N
+D 
+$ENDCMP
+#
+$CMP SVF-V2.0
+D XM8 SVF Single board without output VCA
+$ENDCMP
+#
+$CMP JUNO-VCF-V1.2_BS
+D 
+$ENDCMP
+#
+$CMP JUNO-VCF-V1.2_BD
+D 
+$ENDCMP
+#
+$CMP JUNO-VCF-V1.2_T
+D 
+$ENDCMP
+#
+$CMP MOOG-VCF-V1.2
+D 
+$ENDCMP
+#
+$CMP WAVESHAPER-V2.2_HR
+D Xonik waveshaper and sub-oscillator v2.1
+$ENDCMP
+#
+$CMP WAVESHAPER-V2.2_V
+D Xonik waveshaper and sub-oscillator v2.1
+$ENDCMP
+#
+$CMP BUS-MIXER-V1.3
+D Pre filter source/fx mixer  6 channel input / two bus output + 2 fx in/out with separate wet/dry amps for both busses and filter chain input (NB: Inverted)
+$ENDCMP
+#
+$CMP RM-NOISE-DIST-V1.1
+D 
+$ENDCMP
+#
+$CMP VCO-V2_.0
+D 
+$ENDCMP
+#
+$CMP VCO-V2_.2
+D 
+$ENDCMP
+#
+#End Doc Library

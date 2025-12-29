@@ -1,0 +1,196 @@
+(footprint "LED2X4-J"
+	(version 20241229)
+	(generator "pcbnew")
+	(generator_version "9.0")
+	(layer "F.Cu")
+	(descr "2 x 4 mm rectangular LED Everlight 594 2 x 4 mm rectangular LED, 2.54mm pad spacing")
+	(property "Reference" "REF**"
+		(at -5.3 0.3 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "d3bdaf10-4397-4d20-8c00-19da0ff768c2")
+		(effects
+			(font
+				(size 0.560832 0.560832)
+				(thickness 0.048768)
+			)
+			(justify left bottom)
+		)
+	)
+	(property "Value" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(uuid "8650cdde-f38e-4132-bb12-7d2cf5851d93")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "d9c1bfe7-a59b-4249-a1b5-cb053c8b713c")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "98ffd4d6-cee3-4423-894a-43bd2d47fcda")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(fp_line
+		(start -2 -1)
+		(end -2 1)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "90a8e275-f5a5-48ea-a34f-c96545bf82d9")
+	)
+	(fp_line
+		(start -2 1)
+		(end 2 1)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "4567542c-5415-40d4-a72e-83cc300518c0")
+	)
+	(fp_line
+		(start -0.25 -0.5)
+		(end -0.25 0)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "73b51d81-f8a5-46c1-9ca5-cd1d43089e6c")
+	)
+	(fp_line
+		(start -0.25 0)
+		(end -0.5 0)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "8397780f-0c14-416a-97ad-180b43f60b97")
+	)
+	(fp_line
+		(start -0.25 0)
+		(end -0.25 0.5)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "077765a2-96a7-4b7d-9966-00daa38a6d04")
+	)
+	(fp_line
+		(start -0.25 0.5)
+		(end 0.25 0)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "4155f718-7255-4397-a289-43ff092add18")
+	)
+	(fp_line
+		(start 0.25 -0.5)
+		(end 0.25 0)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "089af4c2-45ed-4e02-9dd3-d7da3dacac13")
+	)
+	(fp_line
+		(start 0.25 0)
+		(end -0.25 -0.5)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "505a89b0-5dc2-4401-b712-bf4f08b56e05")
+	)
+	(fp_line
+		(start 0.25 0)
+		(end 0.25 0.5)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "85ee7e74-f5da-40fb-845e-c32bffb2e4ec")
+	)
+	(fp_line
+		(start 0.25 0)
+		(end 0.5 0)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "c6f75a3e-dc20-4dfe-8b8c-97029527d246")
+	)
+	(fp_line
+		(start 2 -1)
+		(end -2 -1)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "ba1091ea-98b3-4d28-abb0-d2048966df97")
+	)
+	(fp_line
+		(start 2 1)
+		(end 2 -1)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "a06eb7dd-87d8-4221-9636-50db6d50f705")
+	)
+	(pad "ANODE" thru_hole circle
+		(at -1.27 0)
+		(size 1.408 1.408)
+		(drill 0.9)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(solder_mask_margin 0.1016)
+		(thermal_bridge_angle 0)
+		(uuid "abae042a-a3d0-4f01-a9ad-ae7593d8f1e1")
+	)
+	(pad "CATHODE" thru_hole circle
+		(at 1.27 0)
+		(size 1.408 1.408)
+		(drill 0.9)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(solder_mask_margin 0.1016)
+		(thermal_bridge_angle 0)
+		(uuid "355fc89a-5ecb-4e88-9615-3a618011497e")
+	)
+	(embedded_fonts no)
+)

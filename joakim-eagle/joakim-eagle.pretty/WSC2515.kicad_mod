@@ -1,0 +1,156 @@
+(footprint "WSC2515"
+	(version 20241229)
+	(generator "pcbnew")
+	(generator_version "9.0")
+	(layer "F.Cu")
+	(descr "Wirewound Resistors, Precision Power\n\nSource: VISHAY wscwsn.pdf")
+	(property "Reference" "REF**"
+		(at -3.2 -2.15 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "882d680d-612a-456a-a9e6-5c5e78d1891f")
+		(effects
+			(font
+				(size 1.1684 1.1684)
+				(thickness 0.1016)
+			)
+			(justify left bottom)
+		)
+	)
+	(property "Value" "WSC2515"
+		(at -3.2 3.4 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "2494c75f-d071-403a-b153-212c32a8712e")
+		(effects
+			(font
+				(size 1.1684 1.1684)
+				(thickness 0.1016)
+			)
+			(justify left bottom)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "ae2e3cf6-6d21-4b1d-88e2-fc5d41a75aa3")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "bc209541-7efc-4b55-9c9e-7230b5502c15")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(fp_line
+		(start -3.075 -1.8)
+		(end -3.075 -1.606)
+		(stroke
+			(width 0.2032)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "b6fcbeaf-ddd6-405c-84f3-f086618ec4e6")
+	)
+	(fp_line
+		(start -3.075 1.606)
+		(end -3.075 1.8)
+		(stroke
+			(width 0.2032)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "76a82f8e-ea03-4cc0-bd5f-670b0ac24498")
+	)
+	(fp_line
+		(start -3.075 1.8)
+		(end 3.05 1.8)
+		(stroke
+			(width 0.2032)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "32244069-adb5-4adb-a8ba-b7be6b226c14")
+	)
+	(fp_line
+		(start 3.05 -1.8)
+		(end -3.075 -1.8)
+		(stroke
+			(width 0.2032)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "4418cde8-6d3e-48a8-94fb-098fd0fa161b")
+	)
+	(fp_line
+		(start 3.05 -1.606)
+		(end 3.05 -1.8)
+		(stroke
+			(width 0.2032)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "71a84d2d-f266-420c-9a81-c6439570c35e")
+	)
+	(fp_line
+		(start 3.05 1.8)
+		(end 3.05 1.606)
+		(stroke
+			(width 0.2032)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "e88d90bd-906f-4053-9d51-4733f5a65468")
+	)
+	(fp_line
+		(start -3.075 -1.8)
+		(end -3.075 1.8)
+		(stroke
+			(width 0.2032)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "2d7dab4a-066f-4989-962c-1da7b7f6dc86")
+	)
+	(fp_line
+		(start 3.05 1.8)
+		(end 3.05 -1.8)
+		(stroke
+			(width 0.2032)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "c3297b5a-18c1-405b-a850-e0f875b20565")
+	)
+	(pad "1" smd rect
+		(at -2.675 0)
+		(size 2.29 2.92)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.1016)
+		(solder_paste_margin 0)
+		(thermal_bridge_angle 0)
+		(uuid "44bcc88d-074d-4d4e-adb0-ab20e93c7fb9")
+	)
+	(pad "2" smd rect
+		(at 2.675 0)
+		(size 2.29 2.92)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.1016)
+		(solder_paste_margin 0)
+		(thermal_bridge_angle 0)
+		(uuid "c65e023f-ae4b-4b04-b070-eff7bd353051")
+	)
+	(embedded_fonts no)
+)

@@ -1,0 +1,208 @@
+(footprint "RK097N-POT-J"
+	(version 20241229)
+	(generator "pcbnew")
+	(generator_version "9.0")
+	(layer "F.Cu")
+	(descr "POTENTIOMETER\n\nRN097N, single carbon potentiometer, 9 mm, 15mm shaft")
+	(property "Reference" "REF**"
+		(at -4.445 -7.62 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "2e45ebd3-05dd-4164-a3d0-062b065bbc3c")
+		(effects
+			(font
+				(size 1.1684 1.1684)
+				(thickness 0.1016)
+			)
+			(justify left bottom)
+		)
+	)
+	(property "Value" "RK097N-POT-J"
+		(at -4.445 -9.525 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "4ece8845-c1cf-4c5a-8352-41d2b71049cd")
+		(effects
+			(font
+				(size 1.1684 1.1684)
+				(thickness 0.1016)
+			)
+			(justify left bottom)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "fe27427a-29a3-42d6-8c25-dfcd195f1871")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "fb568488-6f4c-4f37-a880-887c5157d8b7")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(fp_line
+		(start -4.75 -7)
+		(end -4.75 0)
+		(stroke
+			(width 0.2032)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "a37bec06-587c-4f55-b54c-4825aefade69")
+	)
+	(fp_line
+		(start -4.75 -7)
+		(end 4.75 -7)
+		(stroke
+			(width 0.2032)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "e07b7cf2-fb8f-440f-958b-c61258349322")
+	)
+	(fp_line
+		(start -4.75 0)
+		(end 4.75 0)
+		(stroke
+			(width 0.2032)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "7db7cedb-bb34-48ad-b2d3-12673aeffe5d")
+	)
+	(fp_line
+		(start 4.75 0)
+		(end 4.75 -7)
+		(stroke
+			(width 0.2032)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "ec5023ec-5256-4a4b-9f5c-812187960ab3")
+	)
+	(fp_line
+		(start -3.5 0)
+		(end -3.5 4.5)
+		(stroke
+			(width 0.2032)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "a06ecaa9-52d0-4c7b-a71d-15bb7e7b92c9")
+	)
+	(fp_line
+		(start -3.5 4.5)
+		(end -3 5)
+		(stroke
+			(width 0.2032)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "b72859db-daf7-424c-846c-5e58df8e18d0")
+	)
+	(fp_line
+		(start -3 5)
+		(end -3 15)
+		(stroke
+			(width 0.2032)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "f50d5d6a-b21d-4ab5-b3bb-90bb29eda945")
+	)
+	(fp_line
+		(start -3 5)
+		(end 3 5)
+		(stroke
+			(width 0.2032)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "6b864398-0e02-45a8-ae54-f40bf2edc9e5")
+	)
+	(fp_line
+		(start -3 15)
+		(end 3 15)
+		(stroke
+			(width 0.2032)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "1f355eb7-22f6-468d-aa68-7e7ade27fbfa")
+	)
+	(fp_line
+		(start 3 5)
+		(end 3 15)
+		(stroke
+			(width 0.2032)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "c9265e7d-0380-4ea5-b75a-e81dba37ac42")
+	)
+	(fp_line
+		(start 3 5)
+		(end 3.5 4.5)
+		(stroke
+			(width 0.2032)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "bf338ee0-33fc-4ea0-954f-9a540b4f1c4f")
+	)
+	(fp_line
+		(start 3.5 0)
+		(end 3.5 4.5)
+		(stroke
+			(width 0.2032)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "509b0f49-b0e0-42d9-9891-82ece2bebbca")
+	)
+	(pad "C" thru_hole oval
+		(at 0 -5 90)
+		(size 3.3 1.65)
+		(drill 1.1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(solder_mask_margin 0.1016)
+		(thermal_bridge_angle 0)
+		(uuid "65178365-041a-4358-b59f-2f909584388c")
+	)
+	(pad "L" thru_hole oval
+		(at -2.5 -5 90)
+		(size 3.3 1.65)
+		(drill 1.1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(solder_mask_margin 0.1016)
+		(thermal_bridge_angle 0)
+		(uuid "781410db-3267-48b8-a5fb-a63ad3f33683")
+	)
+	(pad "R" thru_hole oval
+		(at 2.5 -5 90)
+		(size 3.3 1.65)
+		(drill 1.1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(solder_mask_margin 0.1016)
+		(thermal_bridge_angle 0)
+		(uuid "2c80ee7f-0de9-4218-b68b-9bbfe39c51ce")
+	)
+	(embedded_fonts no)
+)

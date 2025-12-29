@@ -1,0 +1,120 @@
+(footprint "R1218"
+	(version 20241229)
+	(generator "pcbnew")
+	(generator_version "9.0")
+	(layer "F.Cu")
+	(descr "CRCW1218 Thick Film, Rectangular Chip Resistors\n\nSource: http://www.vishay.com .. dcrcw.pdf")
+	(property "Reference" "REF**"
+		(at -2.54 -2.54 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "1d415254-f5be-4767-b80f-a95f382835d7")
+		(effects
+			(font
+				(size 1.1684 1.1684)
+				(thickness 0.1016)
+			)
+			(justify left bottom)
+		)
+	)
+	(property "Value" "R1218"
+		(at -2.54 3.81 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "b8c01832-0164-418b-ac6b-04369be8dc37")
+		(effects
+			(font
+				(size 1.1684 1.1684)
+				(thickness 0.1016)
+			)
+			(justify left bottom)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "7eb27e0d-49c6-4928-8b73-74e7440cbddf")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "f6ee7af2-3760-4d4b-a1ab-b9f70096c824")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(fp_line
+		(start -0.913 2.219)
+		(end 0.939 2.219)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "3f71e7bf-ff70-4028-9199-4d1487f52ca3")
+	)
+	(fp_line
+		(start 0.913 -2.219)
+		(end -0.939 -2.219)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "651199e4-73db-4a7e-b166-8bb1be483eb3")
+	)
+	(fp_poly
+		(pts
+			(xy -1.651 2.3) (xy -0.9009 2.3) (xy -0.9009 -2.3) (xy -1.651 -2.3)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill yes)
+		(layer "F.Fab")
+		(uuid "5d19f6e3-a4b5-4ab8-b8dc-d6338fb058a0")
+	)
+	(fp_poly
+		(pts
+			(xy 0.9144 2.3) (xy 1.6645 2.3) (xy 1.6645 -2.3) (xy 0.9144 -2.3)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill yes)
+		(layer "F.Fab")
+		(uuid "29369e27-3796-40d9-a125-45ac8ee89b5a")
+	)
+	(pad "1" smd rect
+		(at -1.475 0)
+		(size 1.05 4.9)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.1016)
+		(solder_paste_margin 0)
+		(thermal_bridge_angle 0)
+		(uuid "496ca8d3-3bac-434d-9c91-ee195ccde656")
+	)
+	(pad "2" smd rect
+		(at 1.475 0)
+		(size 1.05 4.9)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.1016)
+		(solder_paste_margin 0)
+		(thermal_bridge_angle 0)
+		(uuid "850554d8-2b5c-48b8-aa92-0db03a62a194")
+	)
+	(embedded_fonts no)
+)

@@ -1,0 +1,116 @@
+(footprint "WSC6927"
+	(version 20241229)
+	(generator "pcbnew")
+	(generator_version "9.0")
+	(layer "F.Cu")
+	(descr "Wirewound Resistors, Precision Power\n\nSource: VISHAY wscwsn.pdf")
+	(property "Reference" "REF**"
+		(at -8.75 -3.9 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "e83d232f-e3e0-4bc7-a40f-da98cee8a093")
+		(effects
+			(font
+				(size 1.1684 1.1684)
+				(thickness 0.1016)
+			)
+			(justify left bottom)
+		)
+	)
+	(property "Value" "WSC6927"
+		(at -8.75 5.15 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "382d549d-23fa-458b-8aee-bd11f7c09f99")
+		(effects
+			(font
+				(size 1.1684 1.1684)
+				(thickness 0.1016)
+			)
+			(justify left bottom)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "1432e7c5-d9b6-416b-92cd-82faac646ce5")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "378065e7-7dfe-434c-b84f-05811223f325")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(fp_line
+		(start -8.65 3.375)
+		(end 8.65 3.375)
+		(stroke
+			(width 0.2032)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "a0a0ff32-4d94-4113-84f9-b8e47b40878b")
+	)
+	(fp_line
+		(start 8.65 -3.375)
+		(end -8.65 -3.375)
+		(stroke
+			(width 0.2032)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "281beabe-3088-4735-8166-e99975d99a95")
+	)
+	(fp_line
+		(start -8.65 -3.375)
+		(end -8.65 3.375)
+		(stroke
+			(width 0.2032)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "44d8e8cc-d254-4242-a132-4a6296ddb57d")
+	)
+	(fp_line
+		(start 8.65 3.375)
+		(end 8.65 -3.375)
+		(stroke
+			(width 0.2032)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "a462de97-6288-488b-8f9b-c273be42a641")
+	)
+	(pad "1" smd rect
+		(at -7.95 -0.025)
+		(size 3.94 5.97)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.1016)
+		(solder_paste_margin 0)
+		(thermal_bridge_angle 0)
+		(uuid "9b0a2f85-ac62-452a-81fa-bd9d98b927d2")
+	)
+	(pad "2" smd rect
+		(at 7.95 0)
+		(size 3.94 5.97)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.1016)
+		(solder_paste_margin 0)
+		(thermal_bridge_angle 0)
+		(uuid "831e83cc-ad5a-4822-b548-668f3a51a980")
+	)
+	(embedded_fonts no)
+)

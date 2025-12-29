@@ -1,0 +1,193 @@
+(footprint "PJ-320B-JACK-NO-HOLES"
+	(version 20241229)
+	(generator "pcbnew")
+	(generator_version "9.0")
+	(layer "F.Cu")
+	(descr "PJ-320B 3.5mm jack. Is sold as SMD but may possibly be used as through hole as well.")
+	(property "Reference" ""
+		(at 0 0 0)
+		(layer "F.SilkS")
+		(uuid "8f2a4db2-5893-48fb-91ab-6889c758006b")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(uuid "7f623bdb-a4db-48e9-92cd-e8c8ae0deee1")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "06871556-80cf-4b08-bb23-b143275458cc")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "668cbaa1-d503-4ebc-a826-77d5c37f88ce")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(fp_line
+		(start 0 3)
+		(end 0 -3)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "b773e474-9ab7-4ab9-9139-ab23e32c2763")
+	)
+	(fp_line
+		(start 0 3)
+		(end 11.3 3)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "c5e45ee3-4b1b-42b0-84ec-3be92e271125")
+	)
+	(fp_line
+		(start 11.3 -3)
+		(end 0 -3)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "667b205e-5418-43ec-9053-c47b2824a303")
+	)
+	(fp_line
+		(start 11.3 3)
+		(end 11.3 -3)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "e65f3aa3-2bdb-42ba-9712-0037873b6fda")
+	)
+	(fp_line
+		(start -2.7 -2.5)
+		(end -2.7 2.5)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "3c6107a0-b959-4907-a469-ea7a248273d9")
+	)
+	(fp_line
+		(start -2.7 -2.5)
+		(end 0 -2.5)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "f2729349-7472-443c-bc29-356ac2b2f974")
+	)
+	(fp_line
+		(start -2.7 2.5)
+		(end 0 2.5)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "27dbd879-181a-4496-abfd-fa8f4e7780cc")
+	)
+	(fp_text user "S"
+		(at 3.8 2.6 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "28eb9c98-4edc-4196-9ff3-ea60be288ac8")
+		(effects
+			(font
+				(size 1.1684 1.1684)
+				(thickness 0.1016)
+			)
+			(justify left bottom)
+		)
+	)
+	(fp_text user "T"
+		(at 9.884 0.695 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "34c8e11b-93f5-4d89-bdc8-5a1d01b507e8")
+		(effects
+			(font
+				(size 1.1684 1.1684)
+				(thickness 0.1016)
+			)
+			(justify left bottom)
+		)
+	)
+	(fp_text user "R"
+		(at 5.755 -1.373 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "c61a86c3-c5e1-49fd-857d-7d04cd621443")
+		(effects
+			(font
+				(size 1.1684 1.1684)
+				(thickness 0.1016)
+			)
+			(justify left bottom)
+		)
+	)
+	(pad "R" thru_hole circle
+		(at 4.1 -2)
+		(size 1.8 1.8)
+		(drill 1.2)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(solder_mask_margin 0.1016)
+		(thermal_bridge_angle 0)
+		(uuid "6517eeef-bf1a-48c0-93d0-44bea9e08e8e")
+	)
+	(pad "S" thru_hole circle
+		(at 2.1 2)
+		(size 1.8 1.8)
+		(drill 1.2)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(solder_mask_margin 0.1016)
+		(thermal_bridge_angle 0)
+		(uuid "d2751052-e560-4de9-b2f4-5b8125f84ee2")
+	)
+	(pad "T" thru_hole circle
+		(at 9.1 2)
+		(size 1.8 1.8)
+		(drill 1.2)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(solder_mask_margin 0.1016)
+		(thermal_bridge_angle 0)
+		(uuid "1bc1d2e0-5d30-4def-ab1a-cfeca80497b3")
+	)
+	(embedded_fonts no)
+)

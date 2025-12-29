@@ -1,0 +1,138 @@
+(footprint "0617V"
+	(version 20241229)
+	(generator "pcbnew")
+	(generator_version "9.0")
+	(layer "F.Cu")
+	(descr "RESISTOR\n\ntype 0617, grid 5 mm")
+	(property "Reference" "REF**"
+		(at 0.635 -1.4224 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "ac7ebd68-de79-4809-8b8e-997881ab1e5e")
+		(effects
+			(font
+				(size 1.143 1.143)
+				(thickness 0.127)
+			)
+			(justify left bottom)
+		)
+	)
+	(property "Value" "0617V"
+		(at 0.635 2.6162 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "3bd6b930-1e32-4098-a321-d55b23855b4d")
+		(effects
+			(font
+				(size 1.143 1.143)
+				(thickness 0.127)
+			)
+			(justify left bottom)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "1555f6f6-a266-42ff-9de1-3b84c3274d98")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "d84414a3-8e5c-4443-b67d-1e1a3110a440")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(fp_circle
+		(center -2.54 0)
+		(end 0.508 0)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.SilkS")
+		(uuid "33e9f86f-87c4-4d1f-91db-68690d2dd205")
+	)
+	(fp_poly
+		(pts
+			(xy -1.3208 0.4064) (xy 1.3208 0.4064) (xy 1.3208 -0.4064) (xy -1.3208 -0.4064)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill yes)
+		(layer "F.SilkS")
+		(uuid "67164e5c-1cb5-484a-a6fa-5320aa6e851c")
+	)
+	(fp_line
+		(start -2.54 0)
+		(end -1.27 0)
+		(stroke
+			(width 0.8128)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "6d200df5-4a3c-4f32-8255-861496c7254a")
+	)
+	(fp_line
+		(start 1.27 0)
+		(end 2.54 0)
+		(stroke
+			(width 0.8128)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "ab0e598e-9021-4750-8d52-9ef5b654d595")
+	)
+	(fp_circle
+		(center -2.54 0)
+		(end -1.397 0)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "3783326a-3dea-401f-85a5-3c434543e982")
+	)
+	(pad "1" thru_hole roundrect
+		(at -2.54 0)
+		(size 1.524 1.524)
+		(drill 1.016)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(roundrect_rratio 0.25)
+		(chamfer_ratio 0.2928932188)
+		(chamfer top_left top_right bottom_left bottom_right)
+		(solder_mask_margin 0.1016)
+		(thermal_bridge_angle 0)
+		(uuid "af32d0fe-5476-4156-bf8d-7ae257d3ca44")
+	)
+	(pad "2" thru_hole roundrect
+		(at 2.54 0)
+		(size 1.524 1.524)
+		(drill 1.016)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(roundrect_rratio 0.25)
+		(chamfer_ratio 0.2928932188)
+		(chamfer top_left top_right bottom_left bottom_right)
+		(solder_mask_margin 0.1016)
+		(thermal_bridge_angle 0)
+		(uuid "86a70330-b2be-4259-9883-18ff74c4bb02")
+	)
+	(embedded_fonts no)
+)

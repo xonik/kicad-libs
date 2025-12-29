@@ -1,0 +1,240 @@
+(footprint "SMTS102C4BN0"
+	(version 20241229)
+	(generator "pcbnew")
+	(generator_version "9.0")
+	(layer "F.Cu")
+	(descr "Toggle switch, AKEYS SMTS 102 C4B N0, 90 degrees angle. On/On")
+	(property "Reference" ""
+		(at 0 0 0)
+		(layer "F.SilkS")
+		(uuid "e64f2822-b011-461b-bbfb-d49060fdf415")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(uuid "34a88a9d-8d9a-4a15-a06b-50905fe7c7df")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "9f5fcd50-e174-4f49-9430-16bcff693230")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "25e3a932-6530-4cce-931b-55d3cf505fcc")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(fp_line
+		(start 0.4 -2.6)
+		(end 0.4 2.6)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "d0b96353-d891-4036-9d28-07b0ab530d9c")
+	)
+	(fp_line
+		(start 0.4 2.6)
+		(end 8.4 2.6)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "92c6e8ff-9bea-4836-b79f-c6611cb31b7b")
+	)
+	(fp_line
+		(start 8.4 -2.6)
+		(end 0.4 -2.6)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "a209b7f5-91cc-47b2-8d1b-1218872f45cf")
+	)
+	(fp_line
+		(start 8.4 -1.27)
+		(end 8.4 -2.6)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "df04fd55-d99e-48d7-b825-0f95e7321d6c")
+	)
+	(fp_line
+		(start 8.4 -1.27)
+		(end 15.64 -1.27)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "29e1a3ee-55b2-4c88-a3e3-ff09505b8b55")
+	)
+	(fp_line
+		(start 8.4 1.27)
+		(end 8.4 -1.27)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "8f7fba7b-c596-4f5b-a959-9608ae58afc7")
+	)
+	(fp_line
+		(start 8.4 2.6)
+		(end 8.4 1.27)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "b2dac3f4-c470-49ca-a187-84c29ee138bd")
+	)
+	(fp_line
+		(start 15.64 -1.27)
+		(end 15.64 1.27)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "377c39bf-acd3-4ad2-9c38-b44be09040ff")
+	)
+	(fp_line
+		(start 15.64 1.27)
+		(end 8.4 1.27)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "7ee50763-1ce5-4cb5-afe6-6c5169ca06c3")
+	)
+	(fp_line
+		(start -5.6 -1.15)
+		(end -9.75 -1.25)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "050e14da-49e0-47ba-b5eb-0446d3b5ef40")
+	)
+	(fp_line
+		(start -5.6 1.15)
+		(end -9.75 1.25)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "764a1b2a-d7f1-42a3-91dc-af3a15dd4f53")
+	)
+	(fp_arc
+		(start -9.75 1.25)
+		(mid -11 0)
+		(end -9.75 -1.25)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "9f82a2ab-38dc-48b8-98d7-eb39d045d454")
+	)
+	(fp_poly
+		(pts
+			(xy -5.6 2.3) (xy 0.4 2.3) (xy 0.4 -2.3) (xy -5.6 -2.3)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill yes)
+		(layer "F.Fab")
+		(uuid "c278f238-b52f-4c3b-bb36-cf3333046b36")
+	)
+	(fp_poly
+		(pts
+			(xy 0 3) (xy 0.4 3) (xy 0.4 -3) (xy 0 -3)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill yes)
+		(layer "F.Fab")
+		(uuid "dd8612b3-c39b-4beb-9ed9-a4424c1d0b7b")
+	)
+	(pad "C" thru_hole circle
+		(at 12.04 0)
+		(size 1.65 1.65)
+		(drill 1.1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(solder_mask_margin 0.1016)
+		(thermal_bridge_angle 0)
+		(uuid "232ef306-95d3-4a91-80d5-7d150a2e9d3f")
+	)
+	(pad "DN" thru_hole circle
+		(at 14.58 0)
+		(size 1.65 1.65)
+		(drill 1.1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(solder_mask_margin 0.1016)
+		(thermal_bridge_angle 0)
+		(uuid "c9687fa1-9854-4b7b-bc12-c8c6e57d03ca")
+	)
+	(pad "NC" thru_hole circle
+		(at 4.4 0)
+		(size 1.65 1.65)
+		(drill 1.1)
+		(layers "*.Cu")
+		(remove_unused_layers no)
+		(solder_mask_margin 0.1016)
+		(zone_connect 2)
+		(thermal_bridge_angle 0)
+		(uuid "e8d110d8-ffb3-4c91-b6f9-d8adbb55e3d0")
+	)
+	(pad "UP" thru_hole circle
+		(at 9.5 0)
+		(size 1.65 1.65)
+		(drill 1.1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(solder_mask_margin 0.1016)
+		(thermal_bridge_angle 0)
+		(uuid "107c7832-cfed-4b97-91d5-b749a19b8f80")
+	)
+	(embedded_fonts no)
+)

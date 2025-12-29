@@ -1,0 +1,168 @@
+(footprint "VMTB60"
+	(version 20241229)
+	(generator "pcbnew")
+	(generator_version "9.0")
+	(layer "F.Cu")
+	(descr "Bulk Metal® Foil Technology, Tubular Axial Lead Resistors, Meets or Exceeds MIL-R-39005 Requirements\n\nMIL SIZE RNC60\nSource: VISHAY .. vta56.pdf")
+	(property "Reference" "REF**"
+		(at -4.445 -2.54 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "d5422f02-bac6-4544-85a4-a323f839202f")
+		(effects
+			(font
+				(size 1.143 1.143)
+				(thickness 0.127)
+			)
+			(justify left bottom)
+		)
+	)
+	(property "Value" "VMTB60"
+		(at -4.445 0.635 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "8a3380ee-72cd-40b9-9f81-7ededb5cef9e")
+		(effects
+			(font
+				(size 1.143 1.143)
+				(thickness 0.127)
+			)
+			(justify left bottom)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "2762fe61-2638-45da-8b66-215817bbfb9f")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "c1a049d4-4654-4b45-9269-21db5e792859")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(fp_line
+		(start -4.6875 -1.95)
+		(end -4.6875 1.95)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "30ba7e80-5242-40f4-a46c-dfe0899c70d2")
+	)
+	(fp_line
+		(start -4.6875 1.95)
+		(end 4.6875 1.95)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "165b75e3-db48-4d0a-8182-a824d2526680")
+	)
+	(fp_line
+		(start 4.6875 -1.95)
+		(end -4.6875 -1.95)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "e257d2a5-fcf9-4461-9b45-47d493735ada")
+	)
+	(fp_line
+		(start 4.6875 1.95)
+		(end 4.6875 -1.95)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "8f00d7ed-6efd-4ce3-a757-468d57b76806")
+	)
+	(fp_poly
+		(pts
+			(xy -5.585 0.3048) (xy -4.6325 0.3048) (xy -4.6325 -0.3048) (xy -5.585 -0.3048)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill yes)
+		(layer "F.SilkS")
+		(uuid "001fd20a-9ba5-4248-8f07-f5f8020ee15d")
+	)
+	(fp_poly
+		(pts
+			(xy 4.6325 0.3048) (xy 5.585 0.3048) (xy 5.585 -0.3048) (xy 4.6325 -0.3048)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill yes)
+		(layer "F.SilkS")
+		(uuid "10d69bc5-eb22-4baf-9334-cce942c4fa50")
+	)
+	(fp_line
+		(start -6.35 0)
+		(end -5.585 0)
+		(stroke
+			(width 0.6096)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "542940fc-24e8-49fb-bf32-ccc0698b72bd")
+	)
+	(fp_line
+		(start 5.585 0)
+		(end 6.35 0)
+		(stroke
+			(width 0.6096)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "f33f8a03-d2cd-4dec-9b0b-7c4b70b1de5a")
+	)
+	(pad "1" thru_hole roundrect
+		(at -6.35 0)
+		(size 1.65 1.65)
+		(drill 1.1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(roundrect_rratio 0.25)
+		(chamfer_ratio 0.2928932188)
+		(chamfer top_left top_right bottom_left bottom_right)
+		(solder_mask_margin 0.1016)
+		(thermal_bridge_angle 0)
+		(uuid "d9e2aab4-de1e-42a6-9a2c-9dd44aa4a5d5")
+	)
+	(pad "2" thru_hole roundrect
+		(at 6.35 0)
+		(size 1.65 1.65)
+		(drill 1.1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(roundrect_rratio 0.25)
+		(chamfer_ratio 0.2928932188)
+		(chamfer top_left top_right bottom_left bottom_right)
+		(solder_mask_margin 0.1016)
+		(thermal_bridge_angle 0)
+		(uuid "d6b0e632-de13-4449-9862-92016bbc6381")
+	)
+	(embedded_fonts no)
+)

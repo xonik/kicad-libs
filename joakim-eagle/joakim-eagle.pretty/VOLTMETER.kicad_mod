@@ -1,0 +1,106 @@
+(footprint "VOLTMETER"
+	(version 20241229)
+	(generator "pcbnew")
+	(generator_version "9.0")
+	(layer "F.Cu")
+	(descr "0.36\" voltmeter from Ali express, 30 x 14.2mm, 26mm between screw holes")
+	(property "Reference" ""
+		(at 0 0 0)
+		(layer "F.SilkS")
+		(uuid "154eda9b-6730-46ac-bb3d-4b7ab4ec984e")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(uuid "fb600314-6a8b-45d0-a050-d58d19713965")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "f4c9ae14-e111-4a97-941f-116162af64d5")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "46fbcf9f-1249-4460-aabd-35f69faf0393")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(fp_line
+		(start -11.4 -8.5)
+		(end -11.4 0)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "cc4d1f55-ebad-4958-8bd1-a565a73dc391")
+	)
+	(fp_line
+		(start -11.4 0)
+		(end 11.4 0)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "d0fe237f-7a54-4959-84e0-dcfce833d542")
+	)
+	(fp_line
+		(start 11.4 -8.5)
+		(end -11.4 -8.5)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "1008be1b-e4f2-45f9-b929-88aaafbfb697")
+	)
+	(fp_line
+		(start 11.4 0)
+		(end 11.4 -8.5)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "4a98bfb5-e2bf-40fe-93c3-5541618afa87")
+	)
+	(fp_poly
+		(pts
+			(xy -6.5 -8.5) (xy 6.5 -8.5) (xy 6.5 -11) (xy -6.5 -11)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill yes)
+		(layer "F.SilkS")
+		(uuid "79e74e24-1b15-41f9-9409-139d65a046a7")
+	)
+	(embedded_fonts no)
+)

@@ -1,0 +1,140 @@
+(footprint "1812X7R"
+	(version 20241229)
+	(generator "pcbnew")
+	(generator_version "9.0")
+	(layer "F.Cu")
+	(descr "Chip Monolithic Ceramic Capacitors Medium Voltage High Capacitance for General Use\n\nSource: http://www.murata.com .. GRM43DR72E224KW01.pdf")
+	(property "Reference" "REF**"
+		(at -1.9456 -1.9958 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "6e59742d-c25d-49e5-8ca5-8a2f3577f127")
+		(effects
+			(font
+				(size 1.1684 1.1684)
+				(thickness 0.1016)
+			)
+			(justify left bottom)
+		)
+	)
+	(property "Value" "1812X7R"
+		(at -1.9456 3.7738 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "0d388f1a-2181-4997-a0d9-8b519dcba0cd")
+		(effects
+			(font
+				(size 1.1684 1.1684)
+				(thickness 0.1016)
+			)
+			(justify left bottom)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "6a616017-3fe1-4e74-a8de-13734da80f38")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "0e9f6e66-7b94-47fc-bb36-61bb2d926c12")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(fp_line
+		(start -0.6 -1.5)
+		(end 0.6 -1.5)
+		(stroke
+			(width 0.2032)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "7ce57471-7308-4c98-9596-be6937799b45")
+	)
+	(fp_line
+		(start 0.6 1.5)
+		(end -0.6 1.5)
+		(stroke
+			(width 0.2032)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "0b7fad86-22e3-47fd-810b-218726f30a48")
+	)
+	(fp_line
+		(start -1.1 -1.5)
+		(end 1.1 -1.5)
+		(stroke
+			(width 0.2032)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "42e16034-c022-4410-9b13-bab4d990c6d0")
+	)
+	(fp_line
+		(start 1.1 1.5)
+		(end -1.1 1.5)
+		(stroke
+			(width 0.2032)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "82f3a26a-8580-4768-b072-319aee5fd2b1")
+	)
+	(fp_poly
+		(pts
+			(xy -1.4 1.6) (xy -1.1 1.6) (xy -1.1 -1.6) (xy -1.4 -1.6)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill yes)
+		(layer "F.Fab")
+		(uuid "a8bacd95-b696-4062-a60d-aaba58435d4d")
+	)
+	(fp_poly
+		(pts
+			(xy 1.4 -1.6) (xy 1.1 -1.6) (xy 1.1 1.6) (xy 1.4 1.6)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill yes)
+		(layer "F.Fab")
+		(uuid "d47a76b0-3a26-4b7e-9741-aeff8a5a4589")
+	)
+	(pad "1" smd rect
+		(at -1.425 0)
+		(size 0.8 3.5)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.1016)
+		(solder_paste_margin 0)
+		(thermal_bridge_angle 0)
+		(uuid "0e1146cc-1708-49d7-ad46-e24f164bdefc")
+	)
+	(pad "2" smd rect
+		(at 1.425 0 180)
+		(size 0.8 3.5)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.1016)
+		(solder_paste_margin 0)
+		(thermal_bridge_angle 0)
+		(uuid "490d6fd1-3e3b-431a-bd3e-40c8cf9fcd6b")
+	)
+	(embedded_fonts no)
+)

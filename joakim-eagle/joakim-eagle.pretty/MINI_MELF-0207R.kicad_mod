@@ -1,0 +1,136 @@
+(footprint "MINI_MELF-0207R"
+	(version 20241229)
+	(generator "pcbnew")
+	(generator_version "9.0")
+	(layer "F.Cu")
+	(descr "CECC Size RC6123 Reflow Soldering\n\nsource Beyschlag")
+	(property "Reference" "REF**"
+		(at -2.2225 -1.5875 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "6f549607-9d39-419c-a070-8610d47f7990")
+		(effects
+			(font
+				(size 1.1684 1.1684)
+				(thickness 0.1016)
+			)
+			(justify left bottom)
+		)
+	)
+	(property "Value" "MINI_MELF-0207R"
+		(at -2.2225 2.54 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "dd5eb76a-539a-44e7-8def-cd42efec0777")
+		(effects
+			(font
+				(size 1.1684 1.1684)
+				(thickness 0.1016)
+			)
+			(justify left bottom)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "33b09151-c585-4c6a-95ac-0193c3abdbc1")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "1fa54ab1-c406-4ff1-a1c0-66793fb80478")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(fp_line
+		(start -1.2125 1)
+		(end 1.2125 1)
+		(stroke
+			(width 0.2032)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "7c8baa2d-f3b7-480c-9206-edc1d7321ac6")
+	)
+	(fp_line
+		(start 1.2125 -1)
+		(end -1.2125 -1)
+		(stroke
+			(width 0.2032)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "2b17e4a0-c9c7-4c65-b37e-bd151dfbbcf7")
+	)
+	(fp_line
+		(start -2.8 -1)
+		(end -2.8 1)
+		(stroke
+			(width 0.2032)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "a7d3eefb-50ae-45ea-b812-8eb751088242")
+	)
+	(fp_line
+		(start -2.8 1)
+		(end 2.8 1)
+		(stroke
+			(width 0.2032)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "ceea123c-3611-4e42-95cf-71492a0d3d2a")
+	)
+	(fp_line
+		(start 2.8 -1)
+		(end -2.8 -1)
+		(stroke
+			(width 0.2032)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "5b962c84-ceb1-4106-be53-bd7735d81d31")
+	)
+	(fp_line
+		(start 2.8 1)
+		(end 2.8 -1)
+		(stroke
+			(width 0.2032)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "0b0887e5-1536-4776-9864-d5d8ba3432ed")
+	)
+	(pad "1" smd rect
+		(at -2.25 0)
+		(size 1.6 2.5)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.1016)
+		(solder_paste_margin 0)
+		(thermal_bridge_angle 0)
+		(uuid "96027989-e1d5-4108-8dfd-318d573113b0")
+	)
+	(pad "2" smd rect
+		(at 2.25 0)
+		(size 1.6 2.5)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.1016)
+		(solder_paste_margin 0)
+		(thermal_bridge_angle 0)
+		(uuid "64fabf16-9859-4605-b585-aedb584301ef")
+	)
+	(embedded_fonts no)
+)

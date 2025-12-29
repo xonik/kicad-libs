@@ -1,0 +1,198 @@
+(footprint "RTRIM3296X_J"
+	(version 20241229)
+	(generator "pcbnew")
+	(generator_version "9.0")
+	(layer "F.Cu")
+	(descr "Trimm resistor BOURNS\n\nSource: http://www.bourns.com/pdfs/3296.pdf  Data sheet ")
+	(property "Reference" "REF**"
+		(at -2.65 4.5 90)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "e85d4289-ed68-4d1a-981b-5e425afbcdfe")
+		(effects
+			(font
+				(size 1.1684 1.1684)
+				(thickness 0.1016)
+			)
+			(justify left bottom)
+		)
+	)
+	(property "Value" "RTRIM3296X_J"
+		(at 3.95 4.5 90)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "1caddb09-d889-4cf4-b38b-67e2ab874899")
+		(effects
+			(font
+				(size 1.1684 1.1684)
+				(thickness 0.1016)
+			)
+			(justify left bottom)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "906aecc8-0b6a-4672-a2f0-573d4b066e43")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "92a8617c-3ae8-4ef7-b283-a21f2541a673")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(fp_line
+		(start -2.25 -4.65)
+		(end 2.25 -4.65)
+		(stroke
+			(width 0.254)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "883a0bb3-7cd4-477e-9323-34d836ae714e")
+	)
+	(fp_line
+		(start -2.25 4.65)
+		(end -2.25 -4.65)
+		(stroke
+			(width 0.254)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "28111364-6080-47bb-b432-8cadb28b632e")
+	)
+	(fp_line
+		(start -1.1 -5.9)
+		(end -0.25 -5.9)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "93d5b389-22d0-4357-91aa-45094e685971")
+	)
+	(fp_line
+		(start -1.1 -4.7)
+		(end -1.1 -5.9)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "c64f71c9-a263-4785-ba57-d44a6b792a51")
+	)
+	(fp_line
+		(start -0.25 -5.9)
+		(end -0.25 -5.4)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "af6e838c-8f34-4849-9f56-1a92aeb89d7d")
+	)
+	(fp_line
+		(start -0.25 -5.4)
+		(end 0.25 -5.4)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "2ac2e13c-96b6-44cf-bee8-96ed1285158b")
+	)
+	(fp_line
+		(start 0.25 -5.9)
+		(end 1.1 -5.9)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "ce89bbea-e235-496d-a55a-72736951d87c")
+	)
+	(fp_line
+		(start 0.25 -5.4)
+		(end 0.25 -5.9)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "fce58bcd-eb52-4ec7-a69d-a81f88e107d4")
+	)
+	(fp_line
+		(start 1.1 -5.9)
+		(end 1.1 -4.7)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "2e291a2b-d3a0-4bfb-acd2-12c3869c77ff")
+	)
+	(fp_line
+		(start 2.25 -4.65)
+		(end 2.25 4.65)
+		(stroke
+			(width 0.254)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "0cba9524-bfbf-4afd-8ded-055f788eda91")
+	)
+	(fp_line
+		(start 2.25 4.65)
+		(end -2.25 4.65)
+		(stroke
+			(width 0.254)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "dd428380-dac2-4f16-a0d0-ce6bb0e3259a")
+	)
+	(pad "1" thru_hole circle
+		(at 0 2.54)
+		(size 1.1176 1.1176)
+		(drill 0.6096)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(solder_mask_margin 0.1016)
+		(thermal_bridge_angle 0)
+		(uuid "22de596a-6e02-46c2-8aa2-5f20e7b80c5b")
+	)
+	(pad "2" thru_hole circle
+		(at 0 0)
+		(size 1.1176 1.1176)
+		(drill 0.6096)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(solder_mask_margin 0.1016)
+		(thermal_bridge_angle 0)
+		(uuid "957e8b8f-b560-448d-a0cd-20bc56cd9af3")
+	)
+	(pad "3" thru_hole circle
+		(at 0 -2.54)
+		(size 1.1176 1.1176)
+		(drill 0.6096)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(solder_mask_margin 0.1016)
+		(thermal_bridge_angle 0)
+		(uuid "ca86b424-7396-4714-96e7-f8d3bfe309cb")
+	)
+	(embedded_fonts no)
+)

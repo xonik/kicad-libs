@@ -1,0 +1,90 @@
+(footprint "62409-1"
+	(version 20241229)
+	(generator "pcbnew")
+	(generator_version "9.0")
+	(layer "F.Cu")
+	(descr "TAB, FASTON, PC Board, 6,35 (.250) Series\n\nDistributor: Digikey - Nb.  A24742-ND\nSource: http://catalog.tycoelectronics.com .. ENG_CD_62409_R.pdf")
+	(property "Reference" "REF**"
+		(at -3.85 -1.27 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "1ab2d3fc-6de7-4d28-a6f1-bd798628141d")
+		(effects
+			(font
+				(size 1.63576 1.63576)
+				(thickness 0.14224)
+			)
+			(justify left bottom)
+		)
+	)
+	(property "Value" "62409-1"
+		(at -3.85 3.81 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "21fc8d9c-4bcd-459a-87bb-34145abde8b1")
+		(effects
+			(font
+				(size 1.63576 1.63576)
+				(thickness 0.14224)
+			)
+			(justify left bottom)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "7dc3fceb-76ac-41ee-8678-c322b27300a7")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "985d4dc0-df1e-404c-9d5d-4008acf78fcb")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(fp_poly
+		(pts
+			(xy -3.75 0.4) (xy 3.75 0.4) (xy 3.75 -0.4) (xy -3.75 -0.4)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill yes)
+		(layer "F.Fab")
+		(uuid "0090d6bc-74f2-451b-b2ee-a889e0f75c79")
+	)
+	(pad "A1" thru_hole oval
+		(at -2.65 0)
+		(size 3.8 1.9)
+		(drill 1.5)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(solder_mask_margin 0.1016)
+		(thermal_bridge_angle 0)
+		(uuid "8e990ddb-881a-4c80-9719-3924d772ed6f")
+	)
+	(pad "A2" thru_hole oval
+		(at 2.65 0)
+		(size 3.8 1.9)
+		(drill 1.5)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(solder_mask_margin 0.1016)
+		(thermal_bridge_angle 0)
+		(uuid "a9907025-e5f0-46ca-94e4-255fe287ee9f")
+	)
+	(embedded_fonts no)
+)

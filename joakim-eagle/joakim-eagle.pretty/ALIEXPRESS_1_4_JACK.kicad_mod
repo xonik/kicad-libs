@@ -1,0 +1,193 @@
+(footprint "ALIEXPRESS_1_4_JACK"
+	(version 20241229)
+	(generator "pcbnew")
+	(generator_version "9.0")
+	(layer "F.Cu")
+	(descr "Stereo jack from Ali Express: https://www.aliexpress.com/item/4000060487846.html?spm=a2g0s.9042311.0.0.573d4c4dBz98zZ")
+	(property "Reference" ""
+		(at 0 0 0)
+		(layer "F.SilkS")
+		(uuid "f0ad86ad-059b-4e70-9ded-f1e7ad3dcdf4")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(uuid "efc036f1-e8f8-4d8e-85ed-28bfeb37acb2")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "60001fbd-7827-497c-b8e1-965343346965")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "27d92460-70c5-4544-8afc-2fe6785d617d")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(fp_line
+		(start 0 6.5)
+		(end 0 -6.5)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "3e35313f-e39f-4f96-9170-e70798c9ea40")
+	)
+	(fp_line
+		(start 0 6.5)
+		(end 25.5 6.5)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "fb65b44c-7d22-494c-97bd-7bf508bf94ac")
+	)
+	(fp_line
+		(start 25.5 -6.5)
+		(end 0 -6.5)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "cf245000-7b35-463b-8818-9c1efff6b29c")
+	)
+	(fp_line
+		(start 25.5 6.5)
+		(end 25.5 -6.5)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "206faf4c-1705-4032-abfe-f050b51858eb")
+	)
+	(fp_line
+		(start -9 -4.5)
+		(end -9 4.5)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "287298e8-1415-42e8-ae62-58fd965d2c3d")
+	)
+	(fp_line
+		(start -9 -4.5)
+		(end 0 -4.5)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "b6f71c57-621d-413c-b5c7-e38db1455381")
+	)
+	(fp_line
+		(start -9 4.5)
+		(end 0 4.5)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "439c21be-66bc-4b6a-b09f-b40873b550c1")
+	)
+	(fp_text user "S"
+		(at 3.8 0.695 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "072996b4-c9ab-4fea-8f65-9a592f7be6cd")
+		(effects
+			(font
+				(size 1.1684 1.1684)
+				(thickness 0.1016)
+			)
+			(justify left bottom)
+		)
+	)
+	(fp_text user "R"
+		(at 18.901 -1.972 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "da59c60b-97da-4739-85a6-a311f5c0628f")
+		(effects
+			(font
+				(size 1.1684 1.1684)
+				(thickness 0.1016)
+			)
+			(justify left bottom)
+		)
+	)
+	(fp_text user "T"
+		(at 18.901 3.108 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "fd16b3c1-c144-44d1-b38a-07e933570197")
+		(effects
+			(font
+				(size 1.1684 1.1684)
+				(thickness 0.1016)
+			)
+			(justify left bottom)
+		)
+	)
+	(pad "R" thru_hole circle
+		(at 22.5 -2.5)
+		(size 3.616 3.616)
+		(drill 2.6)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(solder_mask_margin 0.1016)
+		(thermal_bridge_angle 0)
+		(uuid "2c288999-da0f-4545-be47-a52a00759038")
+	)
+	(pad "S" thru_hole circle
+		(at 7.5 0)
+		(size 3.216 3.216)
+		(drill 2.2)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(solder_mask_margin 0.1016)
+		(thermal_bridge_angle 0)
+		(uuid "756fbb4d-b2b4-4968-aea1-9f22567ecba1")
+	)
+	(pad "T" thru_hole circle
+		(at 22.5 2.5)
+		(size 3.616 3.616)
+		(drill 2.6)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(solder_mask_margin 0.1016)
+		(thermal_bridge_angle 0)
+		(uuid "8584bf33-8d53-4054-b781-147b98da291a")
+	)
+	(embedded_fonts no)
+)

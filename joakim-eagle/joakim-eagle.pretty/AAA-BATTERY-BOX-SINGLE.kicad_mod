@@ -1,0 +1,136 @@
+(footprint "AAA-BATTERY-BOX-SINGLE"
+	(version 20241229)
+	(generator "pcbnew")
+	(generator_version "9.0")
+	(layer "F.Cu")
+	(property "Reference" ""
+		(at 0 0 0)
+		(layer "F.SilkS")
+		(uuid "f588e36c-93bb-47d1-b120-f3895fa7f72f")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(uuid "c4ac8005-dfc6-48ad-a738-2ab6276722f7")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "a01cf193-836d-407e-a9d5-13b595ad969f")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "fa6951a9-aee2-4293-b8fc-7f44eeabeb18")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(fp_line
+		(start -20.32 -2.54)
+		(end -20.32 2.54)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "57e2ee3f-081f-45a0-86d9-dae2a4fde189")
+	)
+	(fp_line
+		(start -17.78 0)
+		(end -22.86 0)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "3bd8e072-ffad-46b7-ad3a-507558258109")
+	)
+	(fp_line
+		(start 22.86 0)
+		(end 17.78 0)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "6ea6f9de-4b93-4374-9087-d43a529b70a9")
+	)
+	(fp_line
+		(start -25.25 -6.5)
+		(end -25.25 6.5)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "Edge.Cuts")
+		(uuid "40cf1408-4d92-4496-8683-f2cb63fd8b48")
+	)
+	(fp_line
+		(start -25.25 -6.5)
+		(end 25.25 -6.5)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "Edge.Cuts")
+		(uuid "9339a695-2873-4096-900e-2fa1d62c7d59")
+	)
+	(fp_line
+		(start -25.25 6.5)
+		(end 25.25 6.5)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "Edge.Cuts")
+		(uuid "e8f5e68e-d055-474b-9083-2ec1020c3b0d")
+	)
+	(fp_line
+		(start 25.25 6.5)
+		(end 25.25 -6.5)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "Edge.Cuts")
+		(uuid "092a9a38-6b2b-4285-97f2-deccac2e718e")
+	)
+	(fp_text user "BATTERY BOX AAA"
+		(at -8.5 0.5 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "53338208-4e5d-481e-8dce-9357a8a9853e")
+		(effects
+			(font
+				(size 1.1684 1.1684)
+				(thickness 0.1016)
+			)
+			(justify left bottom)
+		)
+	)
+	(embedded_fonts no)
+)

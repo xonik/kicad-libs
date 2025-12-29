@@ -1,0 +1,122 @@
+(footprint "DUPONT-PIN-90DEG"
+	(version 20241229)
+	(generator "pcbnew")
+	(generator_version "9.0")
+	(layer "F.Cu")
+	(property "Reference" "REF**"
+		(at -2.54 -1.651 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "c8f439eb-0bbf-46f6-b8f1-94caaa9adfb6")
+		(effects
+			(font
+				(size 1.143 1.143)
+				(thickness 0.127)
+			)
+			(justify left bottom)
+		)
+	)
+	(property "Value" "DUPONT-PIN-90DEG"
+		(at -2.54 -3.429 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "424ca27f-3812-48b5-a9a9-46bbf11d9b2b")
+		(effects
+			(font
+				(size 1.143 1.143)
+				(thickness 0.127)
+			)
+			(justify left bottom)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "840c08b4-c560-46ae-92dc-ca47624db2aa")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "db67ed4e-c34f-4b86-b193-c3080f3bcd38")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(fp_line
+		(start -1.27 15.24)
+		(end -1.27 1.27)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "47fa620a-cc3e-40be-820d-cc4db2b1b9a1")
+	)
+	(fp_line
+		(start -1.27 15.24)
+		(end 1.27 15.24)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "e78f0430-501c-456d-ac23-10a0c0881d57")
+	)
+	(fp_line
+		(start 0 1.27)
+		(end 0 7.2)
+		(stroke
+			(width 0.6096)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "5603c7b8-28cb-4e50-ac55-5938c02bdfc0")
+	)
+	(fp_line
+		(start 1.27 15.24)
+		(end 1.27 1.27)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "03a678a0-5530-4c17-8ff3-f355775440a4")
+	)
+	(fp_poly
+		(pts
+			(xy -0.254 0.254) (xy 0.254 0.254) (xy 0.254 -0.254) (xy -0.254 -0.254)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill yes)
+		(layer "F.Fab")
+		(uuid "e610cf7d-aff9-486d-9db4-97c0f5233b2c")
+	)
+	(pad "1" thru_hole roundrect
+		(at 0 0 90)
+		(size 1.524 1.524)
+		(drill 1.016)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(roundrect_rratio 0.25)
+		(chamfer_ratio 0.2928932188)
+		(chamfer top_left top_right bottom_left bottom_right)
+		(solder_mask_margin 0.1016)
+		(thermal_bridge_angle 0)
+		(uuid "ec543aa5-40b1-431f-af48-a553e6935174")
+	)
+	(embedded_fonts no)
+)
